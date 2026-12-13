@@ -29,11 +29,46 @@ window.casaDaPalavraCatalogo = {
       htmlFile: "artigos/conteudos/querigma/pecado-e-salvacao/pulando-o-abismo-da-vontade-humana-a-vontade-divina-no-misterio-pascal.html",
     },
     {
+      title: "Em nenhum outro há salvação",
+      category: "Querigma",
+      subcategory: "Pecado e Salvação",
+      excerpt: "Da crise de Ezequias à cura no templo, a salvação de Deus vence as falsas seguranças e restitui dignidade.",
+      htmlFile: "artigos/conteudos/querigma/pecado-e-salvacao/em-nenhum-outro-ha-salvacao.html",
+    },
+    {
+      title: "Assumir o senhorio e viver como salvos",
+      category: "Querigma",
+      subcategory: "Senhorio de Jesus",
+      excerpt: "A fidelidade a Deus pede que abandonemos os falsos apoios e deixemos que Ele sacie a sede mais profunda da alma.",
+      htmlFile: "artigos/conteudos/querigma/senhorio-de-jesus/assumir-o-senhorio-e-viver-como-salvos.html",
+    },
+    {
       title: "A Dinâmica da Conversão e a Aliança Divina",
       category: "Querigma",
       subcategory: "Fé e Conversão",
       excerpt: "A conversão nasce da ação do Espírito Santo, que transforma o coração e torna possível viver a aliança com Deus.",
       htmlFile: "artigos/conteudos/querigma/fe-e-conversao/a-dinamica-da-conversao-e-a-alianca-divina.html",
+    },
+    {
+      title: "A santidade e o processo de conversão",
+      category: "Querigma",
+      subcategory: "Fé e Conversão",
+      excerpt: "A conversão acolhe a Palavra, encara a verdade e transforma a vida rumo à santidade completa.",
+      htmlFile: "artigos/conteudos/querigma/fe-e-conversao/a-santidade-e-o-processo-de-conversao.html",
+    },
+    {
+      title: "A videira e os ramos",
+      category: "Querigma",
+      subcategory: "Fé e Conversão",
+      excerpt: "Permanecer em Cristo é receber dele a vida que transforma, poda e faz frutificar.",
+      htmlFile: "artigos/conteudos/querigma/fe-e-conversao/a-videira-e-os-ramos.html",
+    },
+    {
+      title: "Arrependei-vos At 2, 38a",
+      category: "Querigma",
+      subcategory: "Fé e Conversão",
+      excerpt: "O arrependimento cristão nasce do encontro com a Palavra e da ação do Espírito, e se expressa numa vida renovada.",
+      htmlFile: "artigos/conteudos/querigma/fe-e-conversao/arrependei-vos-at-2-38a.html",
     },
     {
       title: "A volta do exílio da babilônia e a força para recomeçar",
@@ -684,6 +719,22 @@ window.casaDaPalavraCatalogo = {
       coverImage: "images\\historia_israel.png",
       description: "",
       amazonUrl: "https://www.amazon.com.br/História-Israel-John-Brigth/dp/8534920885"
+    },
+    {
+      title: "O homem e a eternidade",
+      author: "Reginald Garrigou-Lagrange",
+      category: "São Tomás de Aquino",
+      coverImage: "images\\o_homem_e_a_eternidade.jpg",
+      description: "",
+      amazonUrl: "https://www.amazon.com.br/Homem-Eternidade-Pe-Garrigou-Lagrange/dp/8584911014"
+    },
+    {
+      title: "A paz da alma",
+      author: "Fulton Sheen",
+      category: "Temas Variados",
+      coverImage: "images\\a_paz_da_alma.jpg",
+      description: "",
+      amazonUrl: "https://www.amazon.com.br/paz-alma-Fulton-J-Sheen/dp/6587135854"
     }
     
     
@@ -695,11 +746,20 @@ window.casaDaPalavraCatalogo = {
     "Comentários de Scott Hahn",
     "Temas Variados",
     "Padre José Bortolini",
+    "São Tomás de Aquino",
   ],
   pdfs: [
     // { title: "Título da publicação", author: "Autor", category: "Suma Teológica", file: "materiais/pdfs/publicacao.pdf" },
   ],
   videos: [
+    {
+      id: "49",
+      title: "A videira e os frutos",
+      author: "@tarcisocastro19",
+      category: "Fé e Conversão",
+      embedUrl: "https://www.instagram.com/reel/DforDCNMlGd/embed/",
+      link: "https://www.instagram.com/reel/DforDCNMlGd/",
+    },
     {
       id: "48",
       title: "A oração sacerdotal e o amor de Jesus pelos imperfeitos",
