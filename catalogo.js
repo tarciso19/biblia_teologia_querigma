@@ -1,6 +1,96 @@
 window.casaDaPalavraCatalogo = {
   articles: [
     {
+      title: "O profeta Amós",
+      category: "Profetas",
+      excerpt: "Amós denuncia a injustiça social, o culto vazio e a falsa segurança da eleição em nome da verdadeira justiça.",
+      htmlFile: "artigos/conteudos/profetas/o-profeta-amos.html",
+    },
+    {
+      title: "O profeta Baruc",
+      category: "Profetas",
+      excerpt: "Baruc associa penitência, sabedoria e esperança à vida do povo no exílio e à misericórdia de Deus.",
+      htmlFile: "artigos/conteudos/profetas/o-profeta-baruc.html",
+    },
+    {
+      title: "O profeta Oseias",
+      category: "Profetas",
+      excerpt: "Oseias transforma a imagem matrimonial da aliança em denúncia da infidelidade e anúncio da misericórdia.",
+      htmlFile: "artigos/conteudos/profetas/o-profeta-oseias.html",
+    },
+    {
+      title: "O profeta Joel",
+      category: "Profetas",
+      excerpt: "Joel une penitência, crise ecológica e promessa do derramamento do Espírito no horizonte do Dia de Javé.",
+      htmlFile: "artigos/conteudos/profetas/o-profeta-joel.html",
+    },
+    {
+      title: "O profeta Miqueias",
+      category: "Profetas",
+      excerpt: "Miqueias confronta as elites com justiça social e anuncia a paz, Belém e a síntese ética do culto fiel.",
+      htmlFile: "artigos/conteudos/profetas/o-profeta-miqueias.html",
+    },
+    {
+      title: "O profeta Naum",
+      category: "Profetas",
+      excerpt: "Naum celebra a queda de Nínive e anuncia que a violência dos impérios não permanece impune diante de Deus.",
+      htmlFile: "artigos/conteudos/profetas/o-profeta-naum.html",
+    },
+    {
+      title: "O profeta Habacuc",
+      category: "Profetas",
+      excerpt: "Habacuc transforma o questionamento diante da violência em diálogo de fé e confiança no justo.",
+      htmlFile: "artigos/conteudos/profetas/o-profeta-habacuc.html",
+    },
+    {
+      title: "O profeta Ageu",
+      category: "Profetas",
+      excerpt: "Ageu mobiliza a comunidade pós-exílica para reconstruir o templo e renovar o compromisso coletivo.",
+      htmlFile: "artigos/conteudos/profetas/o-profeta-ageu.html",
+    },
+    {
+      title: "O profeta Zacarias",
+      category: "Profetas",
+      excerpt: "Zacarias une visões do templo restaurado, conversão e esperança escatológica no período pós-exílico.",
+      htmlFile: "artigos/conteudos/profetas/o-profeta-zacarias.html",
+    },
+    {
+      title: "O profeta Abdias",
+      category: "Profetas",
+      excerpt: "Abdias condena Edom pela sua hostilidade e cumplicidade com a destruição de Jerusalém.",
+      htmlFile: "artigos/conteudos/profetas/o-profeta-abdias.html",
+    },
+    {
+      title: "Lamentações",
+      category: "Profetas",
+      excerpt: "O Livro das Lamentações transforma a destruição de Jerusalém em canto fúnebre, consciência do erro e súplica pela compaixão divina.",
+      htmlFile: "artigos/conteudos/profetas/lamentacoes.html",
+    },
+    {
+      title: "O profeta Daniel",
+      category: "Profetas",
+      excerpt: "Daniel articula resistência, linguagem apocalíptica e esperança diante da coerção dos impérios e da opressão de Antíoco IV Epífanes.",
+      htmlFile: "artigos/conteudos/profetas/o-profeta-daniel.html",
+    },
+    {
+      title: "O profeta Isaías",
+      category: "Profetas",
+      excerpt: "Vocação, contexto histórico, crítica social e esperança de restauração percorrem o livro que a tradição divide em três grandes Isaías.",
+      htmlFile: "artigos/conteudos/profetas/o-profeta-isaias.html",
+    },
+    {
+      title: "O profeta Jeremias",
+      category: "Profetas",
+      excerpt: "Denúncia da idolatria, sofrimento profético e esperança de restauração marcam o ministério de Jeremias diante da queda de Jerusalém.",
+      htmlFile: "artigos/conteudos/profetas/o-profeta-jeremias.html",
+    },
+    {
+      title: "O profeta Ezequiel",
+      category: "Profetas",
+      excerpt: "Gestos proféticos, responsabilidade pessoal e esperança de restauração marcam o ministério de Ezequiel no exílio.",
+      htmlFile: "artigos/conteudos/profetas/o-profeta-ezequiel.html",
+    },
+    {
       title: "Parábola do Semeador (Lc 8, 4-15)",
       category: "Querigma",
       subcategory: "Fé e Conversão",
@@ -300,23 +390,7 @@ window.casaDaPalavraCatalogo = {
       "Pós-Exílio",
       "Período Interbíblico / Segundo Templo"
     ],
-    Profetas: [
-      "Isaías",
-      "Jeremias",
-      "Ezequiel",
-      "Oséias",
-      "Joel",
-      "Amós",
-      "Obadias",
-      "Jonas",
-      "Miqueias",
-      "Naum",
-      "Habacuque",
-      "Sofonias",
-      "Ageu",
-      "Zacarias",
-      "Malaquias"
-    ]
+    Profetas: []
   },
   books: [
     { 
