@@ -2,22 +2,22 @@ window.casaDaPalavraCatalogo = {
   articles: [
     {
       title: "Parábola do Semeador (Lc 8, 4-15)",
-      category: "Parábolas",
-      subcategory: "",
+      category: "Querigma",
+      subcategory: "Fé e Conversão",
       excerpt: "A parábola do Semeador revela como a Palavra de Deus encontra e transforma o coração humano.",
       htmlFile: "artigos/conteudos/parabolas/parabola-semeador.html",
     },
     {
       title: "O Fogo Sagrado (2 Mc 1, 19-23)",
-      category: "História de Israel",
-      subcategory: "Macabeus",
+      category: "Querigma",
+      subcategory: "Batismo no Espírito Santo",
       excerpt: "A narrativa de 2 Macabeus destaca a importância do fogo que não se apaga como símbolo da presença de Deus.",
       htmlFile: "artigos/conteudos/historia_israel/macabeus/fogo-sagrado.html",
     },
     {
       title: "Dízimo: certeza de que a Esperança não decepciona (Rm 5,5)",
-      category: "Vida Cristã",
-      subcategory: "",
+      category: "Querigma",
+      subcategory: "Senhorio de Jesus",
       excerpt: "A narrativa de 2 Macabeus destaca a importância do fogo que não se apaga como símbolo da presença de Deus.",
       htmlFile: "artigos\\conteudos\\vida_crista\\fundamentacao_biblica_dizimo.html",
     },
@@ -151,7 +151,7 @@ window.casaDaPalavraCatalogo = {
       title: "A destruição do reino do norte e o governo de Ezequias em Judá",
       category: "História de Israel",
       subcategory: "Reino Dividido",
-      excerpt: "A Assíria destruiu o reino do norte e, sob pressão imperial, Judá precisou escolher entre a submissão e a fidelidade a Jahweh.",
+      excerpt: "A Assíria destruiu o reino do norte e, sob pressão imperial, Judá precisou escolher entre a submissão e a fidelidade a Deus.",
       htmlFile: "artigos/conteudos/historia_israel/livro_historia_israel/11-destruicao-do-reino-do-norte-e-o-governo-de-ezequias-em-juda.html",
     },
     {
@@ -172,7 +172,7 @@ window.casaDaPalavraCatalogo = {
       title: "O último século do reino de Judá: Sofonias e Jeremias",
       category: "História de Israel",
       subcategory: "Reino Dividido",
-      excerpt: "Sofonias e Jeremias anunciam o juízo de Jahweh e a necessidade de conversão antes da queda de Jerusalém.",
+      excerpt: "Sofonias e Jeremias anunciam o juízo de Deus e a necessidade de conversão antes da queda de Jerusalém.",
       htmlFile: "artigos/conteudos/historia_israel/livro_historia_israel/14-ultimo-seculo-do-reino-de-juda-sofonias-e-jeremias.html",
     },
     {
@@ -250,35 +250,35 @@ window.casaDaPalavraCatalogo = {
       category: "História de Israel",
       subcategory: "Período Interbíblico / Segundo Templo",
       excerpt: "O fim do domínio persa e o avanço do mundo grego redefiniram o espaço político e religioso do povo judeu antes do Novo Testamento.",
-      htmlFile: "artigos/conteudos/teologia_biblica_e_historia_de_israel/periodo_interbiblico/25-contexto-historico-politico-do-dominio-persa-ao-impacto-do-helenismo.html",
+      htmlFile: "artigos/conteudos/historia_israel/livro_historia_israel/25-contexto-historico-politico-do-dominio-persa-ao-impacto-do-helenismo.html",
     },
     {
       title: "O Domínio Ptolomaico, Selêucida e a Crise da Helenização",
       category: "História de Israel",
       subcategory: "Período Interbíblico / Segundo Templo",
       excerpt: "Com Ptolomeus e Selêucidas, a cultura grega transformou a vida religiosa de Judá e gerou uma crise de identidade profunda.",
-      htmlFile: "artigos/conteudos/teologia_biblica_e_historia_de_israel/periodo_interbiblico/26-dominio-ptolomaico-selêucida-e-a-crise-da-helenizacao.html",
+      htmlFile: "artigos/conteudos/historia_israel/livro_historia_israel/26-dominio-ptolomaico-selêucida-e-a-crise-da-helenizacao.html",
     },
     {
       title: "A Revolta dos Macabeus e a Purificação do Templo",
       category: "História de Israel",
       subcategory: "Período Interbíblico / Segundo Templo",
       excerpt: "A resistência dos Macabeus purificou o Templo e devolveu ao povo judeu a liberdade de viver a fé com coragem e fidelidade.",
-      htmlFile: "artigos/conteudos/teologia_biblica_e_historia_de_israel/periodo_interbiblico/27-a-revolta-dos-macabeus-e-a-purificacao-do-templo.html",
+      htmlFile: "artigos/conteudos/historia_israel/livro_historia_israel/27-a-revolta-dos-macabeus-e-a-purificacao-do-templo.html",
     },
     {
       title: "O Judaísmo no Fim do Período do Antigo Testamento: Lei, Culto e Escatologia",
       category: "História de Israel",
       subcategory: "Período Interbíblico / Segundo Templo",
       excerpt: "A Torá, o culto e a esperança escatológica consolidaram o judaísmo como comunidade de memória e expectativa antes do Novo Testamento.",
-      htmlFile: "artigos/conteudos/teologia_biblica_e_historia_de_israel/periodo_interbiblico/28-o-judaismo-no-fim-do-periodo-do-antigo-testamento-lei-culto-e-escatologia.html",
+      htmlFile: "artigos/conteudos/historia_israel/livro_historia_israel/28-o-judaismo-no-fim-do-periodo-do-antigo-testamento-lei-culto-e-escatologia.html",
     },
     {
       title: "Em Direção à Plenitude dos Tempos: Partidos e Seitas Religiosas",
       category: "História de Israel",
       subcategory: "Período Interbíblico / Segundo Templo",
       excerpt: "Saduceus, fariseus, zelotas e essênios revelam a diversidade religiosa do período que preparou o cenário para o Novo Testamento.",
-      htmlFile: "artigos/conteudos/teologia_biblica_e_historia_de_israel/periodo_interbiblico/29-em-direcao-a-plenitude-dos-tempos-partidos-e-seitas-religiosas.html",
+      htmlFile: "artigos/conteudos/historia_israel/livro_historia_israel/29-em-direcao-a-plenitude-dos-tempos-partidos-e-seitas-religiosas.html",
     },
   ],
   articleCategories: {
@@ -290,9 +290,7 @@ window.casaDaPalavraCatalogo = {
       "Batismo no Espírito Santo",
       "Amor aos irmãos"
     ],
-    Parábolas: [],
     "História de Israel": [
-      "Macabeus",
       "Período dos Juízes",
       "Período Monárquico",
       "Reino Dividido",
@@ -302,8 +300,23 @@ window.casaDaPalavraCatalogo = {
       "Pós-Exílio",
       "Período Interbíblico / Segundo Templo"
     ],
-    "Vida Cristã": [
-    ],
+    Profetas: [
+      "Isaías",
+      "Jeremias",
+      "Ezequiel",
+      "Oséias",
+      "Joel",
+      "Amós",
+      "Obadias",
+      "Jonas",
+      "Miqueias",
+      "Naum",
+      "Habacuque",
+      "Sofonias",
+      "Ageu",
+      "Zacarias",
+      "Malaquias"
+    ]
   },
   books: [
     { 
@@ -735,6 +748,22 @@ window.casaDaPalavraCatalogo = {
       coverImage: "images\\a_paz_da_alma.jpg",
       description: "",
       amazonUrl: "https://www.amazon.com.br/paz-alma-Fulton-J-Sheen/dp/6587135854"
+    },
+    {
+      title: "Comentário Bíblico Popular - Antigo Testamento",
+      author: "William MacDonald",
+      category: "Comentários Bíblicos",
+      coverImage: "images\\comentario_biblico_popular_antigo_testamento.jpg",
+      description: "",
+      amazonUrl: "https://www.amazon.com.br/Coment%C3%A1rio-B%C3%ADblico-popular-Antigo-testamento/dp/8573256230"
+    },
+    {
+      title: "Comentário Bíblico Popular - Novo Testamento",
+      author: "William MacDonald",
+      category: "Comentários Bíblicos",
+      coverImage: "images\\comentario_biblico_popular_novo_testamento.jpg",
+      description: "",
+      amazonUrl: "https://www.amazon.com.br/Coment%C3%A1rio-B%C3%ADblico-Popular-Novo-Testamento/dp/8573255382"
     }
     
     
