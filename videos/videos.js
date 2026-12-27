@@ -56,6 +56,19 @@ function renderVideos() {
       details.push(`${new Intl.NumberFormat("pt-BR").format(material.views)} visualizações`);
     }
     entry.append(card, createElement("p", "video-detail", details.join(" · ")));
+
+    if (material.audio) {
+      const audioContainer = createElement("div", "audio-container");
+      const audioLabel = createElement("span", "audio-label", "🎧 Ouvir apenas o áudio:");
+      const audioElement = document.createElement("audio");
+      audioElement.controls = true;
+      audioElement.preload = "none";
+      audioElement.src = new URL(material.audio, siteRoot).href;
+      audioElement.setAttribute("aria-label", `Áudio: ${material.title}`);
+      audioContainer.append(audioLabel, audioElement);
+      entry.append(audioContainer);
+    }
+
     videoList.append(entry);
   }
 

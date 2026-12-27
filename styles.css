@@ -147,8 +147,15 @@ h2 { margin-bottom: 0; font-size: clamp(40px, 4.3vw, 58px); line-height: 1.05; }
 .empty-icon { display: inline-grid; place-items: center; width: 36px; height: 36px; border: 1px solid #c9c9bf; border-radius: 50%; color: var(--wine); font-size: 22px; }
 .empty-state p { margin: 12px 0 7px; font-family: var(--serif); font-size: 19px; color: #45483e; }
 .empty-state a { font-size: 11px; color: var(--wine); font-weight: 700; }
-.material-card { min-width: 0; padding: 18px; background: var(--paper); border: 1px solid #dfddd4; display: flex; align-items: center; gap: 15px; }
-.pdf-symbol { width: 46px; height: 56px; flex: 0 0 auto; display: grid; place-items: center; color: #fff; background: var(--wine); font-size: 11px; font-weight: 700; }
+.material-card { min-width: 0; padding: 18px; background: var(--paper); border: 1px solid #dfddd4; display: flex; flex-direction: column; gap: 15px; }
+.material-cover { position: relative; aspect-ratio: 16 / 9; display: flex; flex-direction: column; justify-content: space-between; gap: 12px; overflow: hidden; padding: 20px; background: var(--wine); color: #f5f0df; }
+.material-cover.has-image { padding: 0; background: #f5f0df; }
+.material-cover-image { width: 100%; height: 100%; display: block; object-fit: cover; }
+.material-cover-title { font-family: var(--serif); font-size: 19px; line-height: 1.25; }
+.material-cover-category { font-size: 9px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; }
+.material-cover-mark { position: absolute; right: 18px; bottom: 12px; font-family: var(--serif); font-size: 28px; line-height: 1; opacity: .5; }
+.material-cover-badge { position: absolute; top: 0; left: 0; padding: 5px 10px; background: var(--wine-dark); color: #fff; font-size: 9px; font-weight: 700; letter-spacing: 1px; }
+.material-cover:hover .material-cover-badge { background: var(--gold); }
 .material-info { flex: 1; min-width: 0; }
 .material-info h3 { margin: 0 0 5px; overflow-wrap: anywhere; font-family: var(--serif); font-size: 17px; font-weight: 500; }
 .material-info p { margin: 0; color: var(--muted); font-size: 10px; }
@@ -576,4 +583,26 @@ h2 { margin-bottom: 0; font-size: clamp(40px, 4.3vw, 58px); line-height: 1.05; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
+
+.audio-container {
+  margin-top: 12px;
+  padding: 12px 14px;
+  background: rgba(0, 0, 0, 0.02);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.audio-label {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--heading-color, #2c2c2c);
+}
+
+.audio-container audio {
+  width: 100%;
+  height: 36px;
 }

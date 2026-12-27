@@ -15,21 +15,37 @@ const historyFlowStepDescription = document.querySelector("#history-flow-step-de
 const historyFlowRead = document.querySelector("#history-flow-read");
 const historyFlowPrevious = document.querySelector("#history-flow-previous");
 const historyFlowNext = document.querySelector("#history-flow-next");
-const pdfList = document.querySelector("#pdf-list");
-const pdfCount = document.querySelector("#pdf-count");
-const pdfSearch = document.querySelector("#pdf-search");
-const pdfCategoryFilter = document.querySelector("#pdf-category-filter");
 const siteRoot = new URL("../", window.location.href);
 const historyFlowOrder = [
+  ["00-israel-no-periodo-dos-juizes.html", "Período dos Juízes", "Israel", "A identidade de Israel se forma na teocracia, no culto central, na Aliança e na soberania de Iahweh sobre o povo."],
   ["01-saul.html", "Monarquia nascente", "Saul", "A liderança tribal dá lugar à monarquia em meio à ameaça filisteia e à crise das instituições de Israel."],
   ["02-davi.html", "Reino unificado", "Davi", "Davi reúne as tribos, estabelece Jerusalém como centro político e religioso e recebe a promessa davídica."],
   ["03-salomao.html", "Reino unificado", "Salomão", "O reino alcança prosperidade e constrói o Templo, mas os custos sociais e políticos preparam uma crise."],
   ["04-olhar_teologico_primeiros_anos_da_monarquia.html", "Leitura teológica", "A monarquia", "Uma leitura da passagem da confederação tribal ao Estado e do sentido teológico da monarquia."],
   ["05-cisma.html", "Reino dividido", "A cisão", "A ruptura após Salomão forma os reinos de Israel, ao norte, e Judá, ao sul."],
   ["06-casa_amri.html", "Reino do Norte", "Casa de Amri", "A dinastia de Amri fortalece politicamente Israel, enquanto enfrenta a crítica profética à apostasia cultual."],
-  ["08-jéu.html", "Reino do Norte", "Jeú", "O golpe de Jeú encerra a dinastia de Amri e marca um período de instabilidade nos reinos divididos."],
+  ["08-jéu.html", "Reino do Norte", "Jeú", "O golpe de Jeú encerra a dinastia de Amri e abre um período de instabilidade nos reinos divididos."],
   ["09-profetismo_antes_assiria.html", "Profetas do século VIII", "Profetismo", "Em meio à prosperidade, Amós e Oseias denunciam a injustiça e a infidelidade à aliança."],
   ["07-invasao_assiria.html", "Queda do Reino do Norte", "Invasão assíria", "A instabilidade política e a pressão assíria culminam na queda de Samaria e no fim do Reino do Norte."],
+  ["11-destruicao-do-reino-do-norte-e-o-governo-de-ezequias-em-juda.html", "Assíria e Judá", "Rei Ezequias", "A queda do Reino do Norte aproxima a ameaça assíria de Jerusalém e põe à prova a confiança de Judá."],
+  ["12-profetas-do-fim-do-seculo-viii-em-juda-isaias-e-miqueias.html", "Profetas do século VIII", "Isaías e Miqueias", "Os profetas denunciam a injustiça, o culto vazio e a crise moral de Judá em meio à prosperidade."],
+  ["13-ultimo-seculo-do-reino-de-juda-manasses-e-josias.html", "Judá no século VII", "Manassés e Josias", "A apostasia de Manassés e a reforma de Josias mostram o confronto entre decadência moral e renovação."],
+  ["14-ultimo-seculo-do-reino-de-juda-sofonias-e-jeremias.html", "Profetas finais de Judá", "Sofonias e Jeremias", "Os profetas anunciam o juízo e chamam Judá à conversão antes da queda de Jerusalém."],
+  ["15-a-babilonia-e-os-ultimos-dias-de-juda.html", "Babilônia e exílio", "Queda de Jerusalém", "As deportações e a destruição de Jerusalém marcam o cativeiro babilônico e o fim da monarquia."],
+  ["16-profetas-dos-ultimos-dias-de-juda-habacuque-e-jeremias.html", "Profetas do exílio", "Habacuque e Jeremias", "Habacuque questiona o juízo e Jeremias sustenta a esperança na fidelidade e na obediência a Deus."],
+  ["17-profeta-ezequiel.html", "Exílio e profetas", "Ezequiel", "No exílio, Ezequiel anuncia o juízo sobre Judá e anuncia uma restauração da vida e da presença divina."],
+  ["18-a-vida-no-exilio-como-ficou-jerusalem-os-exilados-na-babilonia-o-exilio-e-a-religiao-de-israel.html", "Exílio e identidade", "Vida no exílio", "Jerusalém em ruínas e os exilados na Babilônia reorganizam a memória, a identidade e a fé do povo."],
+  ["19-os-ultimos-dias-do-imperio-babilonico-e-a-queda-da-babilonia.html", "Queda da Babilônia", "O império babilônico", "O auge de riqueza e orgulho da Babilônia dá lugar à crise interna e à mudança do equilíbrio político."],
+  ["20-o-segundo-isaias.html", "Profetas e exílio", "Segundo Isaías", "No exílio, o segundo Isaías anuncia consolação, libertação e uma nova criação para o povo."],
+  ["21-decreto-de-ciro-e-a-primeira-onda-de-retorno.html", "Pós-Exílio", "Decreto de Ciro", "A liberdade concedida por Ciro permite o retorno e inaugura a reconstrução do povo e do culto."],
+  ["22-tensoes-sociais-sincretismo-e-reconstrucao-do-templo.html", "Pós-Exílio", "Reconstrução do Templo", "Rivalidades, conflitos sociais e riscos de sincretismo acompanham a reconstrução do Templo."],
+  ["23-as-reformas-de-neemias-e-esdras.html", "Pós-Exílio", "Neemias e Esdras", "A restauração da cidade, da justiça e da Lei consolida a identidade religiosa da comunidade."],
+  ["24-o-fim-do-periodo-persa-e-a-transicao-para-o-helenismo.html", "Pós-Exílio", "Fim da Pérsia", "A instabilidade persa e a chegada de Alexandre inauguram uma nova fase para Judá."],
+  ["25-contexto-historico-politico-do-dominio-persa-ao-impacto-do-helenismo.html", "Período Interbíblico", "Persas e Helenismo", "O fim do domínio persa e o impacto da cultura grega remodelam o cenário político e religioso de Judá."],
+  ["26-dominio-ptolomaico-selêucida-e-a-crise-da-helenizacao.html", "Período Interbíblico", "Ptolomeus e Selêucidas", "Os conflitos entre Ptolomeus e Selêucidas levam à crise da identidade judaica diante da helenização."],
+  ["27-a-revolta-dos-macabeus-e-a-purificacao-do-templo.html", "Período Interbíblico", "Macabeus", "A resistência dos Macabeus purifica o Templo e devolve ao povo a liberdade de viver a fé."],
+  ["28-o-judaismo-no-fim-do-periodo-do-antigo-testamento-lei-culto-e-escatologia.html", "Período Interbíblico", "Judaísmo", "Lei, culto e esperança escatológica consolidam uma comunidade formada pela memória e pela expectativa."],
+  ["29-em-direcao-a-plenitude-dos-tempos-partidos-e-seitas-religiosas.html", "Período Interbíblico", "Partidos e seitas", "Saduceus, fariseus, zelotas e essênios mostram a diversidade religiosa que prepara o cenário do Novo Testamento."],
 ];
 let activeHistoryFlowIndex = 0;
 
@@ -38,16 +54,6 @@ function createElement(tag, className, text) {
   if (className) element.className = className;
   if (text) element.textContent = text;
   return element;
-}
-
-function populatePdfCategoryFilter() {
-  const categories = [...new Set(catalog.pdfs.map((material) => material.category).filter(Boolean))]
-    .sort((first, second) => first.localeCompare(second, "pt-BR"));
-  for (const category of categories) {
-    const option = createElement("option", "", category);
-    option.value = category;
-    pdfCategoryFilter.append(option);
-  }
 }
 
 function getArticleCategory(article) {
@@ -67,8 +73,7 @@ function getArticleSubcategories(category) {
     .filter((article) => getArticleCategory(article) === category)
     .map((article) => article.subcategory)
     .filter(Boolean);
-  return [...new Set([...configured, ...presentInArticles])]
-    .sort((first, second) => first.localeCompare(second, "pt-BR"));
+  return [...new Set([...configured, ...presentInArticles])];
 }
 
 function getArticleUrl(category = "", subcategory = "") {
@@ -335,42 +340,6 @@ function renderArticleSearchResults() {
   for (const article of matches) articleList.append(renderArticleCard(article));
 }
 
-function renderPdfs() {
-  const query = pdfSearch.value.trim().toLocaleLowerCase("pt-BR");
-  const category = pdfCategoryFilter.value;
-  const materials = catalog.pdfs.filter((material) => {
-    const searchableText = [material.title, material.author, material.category]
-      .filter(Boolean)
-      .join(" ")
-      .toLocaleLowerCase("pt-BR");
-    return searchableText.includes(query) && (!category || material.category === category);
-  });
-
-  pdfList.replaceChildren();
-  pdfCount.textContent = String(catalog.pdfs.length);
-
-  if (materials.length === 0) {
-    const empty = createElement("p", "pdf-empty", catalog.pdfs.length ? "Nenhum PDF corresponde à busca." : "Novos materiais de estudo estarão disponíveis em breve.");
-    pdfList.append(empty);
-    return;
-  }
-
-  for (const material of materials) {
-    const card = createElement("article", "material-card");
-    const symbol = createElement("span", "pdf-symbol", "PDF");
-    const info = createElement("div", "material-info");
-    const title = createElement("h3", "", material.title);
-    const detail = createElement("p", "", [material.author, material.category].filter(Boolean).join(" · "));
-    const download = createElement("a", "material-download", "Baixar PDF ↓");
-    info.append(title, detail);
-    download.href = new URL(material.file, siteRoot).href;
-    download.setAttribute("download", "");
-    download.setAttribute("aria-label", `Baixar PDF: ${material.title}`);
-    card.append(symbol, info, download);
-    pdfList.append(card);
-  }
-}
-
 articleSearch.addEventListener("input", renderArticleSearchResults);
 historyFlowOpen.addEventListener("click", () => {
   populateHistoryFlow();
@@ -401,8 +370,4 @@ articleBreadcrumbs.addEventListener("click", (event) => {
   document.querySelector(".article-library").scrollIntoView({ behavior: "smooth", block: "start" });
 });
 window.addEventListener("popstate", renderArticles);
-pdfSearch.addEventListener("input", renderPdfs);
-pdfCategoryFilter.addEventListener("change", renderPdfs);
-populatePdfCategoryFilter();
 renderArticles();
-renderPdfs();

@@ -10,7 +10,11 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="search.css">
+  <link rel="stylesheet" href="saints.css">
+  <script src="catalogo.js" defer></script>
   <script src="app.js" defer></script>
+  <script src="global-search.js" defer></script>
 </head>
 <body class="home-page">
   <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
@@ -26,6 +30,7 @@
       <a href="index.html" aria-current="page">Início</a>
       <a href="videos/index.html">Vídeos</a>
       <a href="artigos/index.html">Artigos</a>
+      <a href="materiais/index.html">Materiais</a>
       <a class="nav-cta" href="livros/index.html">Livros para estudo <span aria-hidden="true">↗</span></a>
     </nav>
   </header>
@@ -41,62 +46,44 @@
       <div class="updates-signup-copy">
         <p class="updates-signup-kicker">Novidades do projeto</p>
         <h2 id="updates-title">Novos conteúdos, direto até você.</h2>
-        <p>Inscreva-se para receber uma notificação quando publicarmos novos conteúdos.</p>
+        <p>Inscreva-se para receber uma notificação quando novos conteúdos forem publicados.</p>
       </div>
       <a class="updates-signup-link" href="https://forms.cloud.microsoft/r/aWVQ2z2UGE" target="_blank" rel="noopener noreferrer">
         Quero receber novidades <span aria-hidden="true">↗</span>
       </a>
     </aside>
 
-    <section class="home-carousel" aria-label="Explore o site Bíblia, Teologia e Querigma">
-      <div class="carousel-toolbar">
-        <p><span class="eyebrow-line"></span> Explore o site</p>
-        <div class="carousel-controls">
-          <button class="carousel-arrow" type="button" data-carousel-previous aria-label="Seção anterior">←</button>
-          <span class="carousel-count" aria-live="polite"><span data-carousel-current>01</span> / 03</span>
-          <button class="carousel-arrow" type="button" data-carousel-next aria-label="Próxima seção">→</button>
+    <!-- Global Search Section replacing the Carousel -->
+    <section class="home-search-section" aria-labelledby="global-search-title">
+      <div class="global-search-container">
+        <div class="global-search-header">
+          <p class="eyebrow"><span class="eyebrow-line"></span> Pesquisa global no site</p>
+          <h2 id="global-search-title">O que você deseja encontrar hoje?</h2>
+          <p class="global-search-subtitle">Busque em artigos, vídeos, materiais, PDFs e publicações.</p>
         </div>
-      </div>
-      <div class="carousel-viewport" id="home-menu" aria-roledescription="carrossel">
-        <div class="carousel-track" data-carousel-track>
-          <article class="carousel-slide" style="--slide-image: url('https://images.unsplash.com/photo-1504052434569-70ad5836ab65?auto=format&fit=crop&w=1800&q=85')" aria-roledescription="slide" aria-label="1 de 3">
-            <div class="carousel-slide-copy">
-              <span class="carousel-kicker">01 / PARA OUVIR E ASSISTIR</span>
-              <h2>Vídeos para <em>aprofundar</em></h2>
-              <p>Catequeses, homilias e reflexões para acompanhar a caminhada de fé.</p>
-              <a class="button button-light" href="videos/index.html">Explorar vídeos <span aria-hidden="true">↗</span></a>
-            </div>
-            <span class="carousel-mark" aria-hidden="true">&#10013;</span>
-          </article>
-          <article class="carousel-slide" style="--slide-image: url('https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=1800&q=85')" aria-roledescription="slide" aria-label="2 de 3" aria-hidden="true" inert>
-            <div class="carousel-slide-copy">
-              <span class="carousel-kicker">02 / ESTUDO DA PALAVRA</span>
-              <h2>Artigos para <em>formar e anunciar</em></h2>
-              <p>Leituras bíblico-teológicas para o estudo e a preparação de pregadores.</p>
-              <a class="button button-light" href="artigos/index.html">Ler artigos <span aria-hidden="true">↗</span></a>
-            </div>
-            <span class="carousel-mark" aria-hidden="true">&#10013;</span>
-          </article>
-          <article class="carousel-slide" style="--slide-image: url('https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=1800&q=85')" aria-roledescription="slide" aria-label="3 de 3" aria-hidden="true" inert>
-            <div class="carousel-slide-copy">
-              <span class="carousel-kicker">03 / BIBLIOTECA DE ESTUDO</span>
-              <h2>Livros para <em>seguir mais fundo</em></h2>
-              <p>Sugestões de leitura conectadas à missão de formação bíblica, teológica e querigmática do projeto.</p>
-              <a class="button button-light" href="livros/index.html">Ver sugestões <span aria-hidden="true">↗</span></a>
-            </div>
-            <span class="carousel-mark" aria-hidden="true">&#10013;</span>
-          </article>
+        <div class="global-search-box-wrapper">
+          <div class="search-box global-search-input-box">
+            <span class="search-icon" aria-hidden="true">🔍</span>
+            <input type="search" id="global-search-input" placeholder="Digite sua busca (ex: Amós, Ezequias, conversão, dízimo...)" autocomplete="off" aria-label="O que você deseja encontrar hoje?">
+            <button type="button" id="global-search-clear" class="global-search-clear" aria-label="Limpar busca" style="display: none;">✕</button>
+          </div>
         </div>
-      </div>
-      <div class="carousel-pagination" role="group" aria-label="Escolher seção">
-        <button type="button" data-carousel-to="0" aria-label="Ir para Vídeos" aria-pressed="true"></button>
-        <button type="button" data-carousel-to="1" aria-label="Ir para Artigos" aria-pressed="false"></button>
-        <button type="button" data-carousel-to="2" aria-label="Ir para Livros para estudo" aria-pressed="false"></button>
+        <div id="global-search-results" class="global-search-results" aria-live="polite">
+          <!-- Results populated dynamically -->
+        </div>
       </div>
     </section>
+
     <p class="home-footnote">Bíblia, Teologia e Querigma <span>·</span> Formação católica para a vida de fé</p>
   </main>
 
-  <footer class="site-footer"><a class="brand footer-brand" href="index.html"><span class="brand-mark" aria-hidden="true">&#10013;</span><span>Bíblia, Teologia e Querigma</span></a><span>Palavra para estudar, anunciar e viver.</span><a href="#conteudo">Voltar ao início ↑</a></footer>
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">&#10013;</span>
+      <span>Bíblia, Teologia e Querigma</span>
+    </a>
+    <span>Palavra para estudar, anunciar e viver.</span>
+    <a href="#conteudo">Voltar ao início ↑</a>
+  </footer>
 </body>
 </html>
