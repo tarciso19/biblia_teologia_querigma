@@ -15,10 +15,6 @@ const historyFlowStepDescription = document.querySelector("#history-flow-step-de
 const historyFlowRead = document.querySelector("#history-flow-read");
 const historyFlowPrevious = document.querySelector("#history-flow-previous");
 const historyFlowNext = document.querySelector("#history-flow-next");
-const pdfList = document.querySelector("#pdf-list");
-const pdfCount = document.querySelector("#pdf-count");
-const pdfSearch = document.querySelector("#pdf-search");
-const pdfCategoryFilter = document.querySelector("#pdf-category-filter");
 const siteRoot = new URL("../", window.location.href);
 const historyFlowOrder = [
   ["00-israel-no-periodo-dos-juizes.html", "Período dos Juízes", "Israel", "A identidade de Israel se forma na teocracia, no culto central, na Aliança e na soberania de Iahweh sobre o povo."],
@@ -58,16 +54,6 @@ function createElement(tag, className, text) {
   if (className) element.className = className;
   if (text) element.textContent = text;
   return element;
-}
-
-function populatePdfCategoryFilter() {
-  const categories = [...new Set(catalog.pdfs.map((material) => material.category).filter(Boolean))]
-    .sort((first, second) => first.localeCompare(second, "pt-BR"));
-  for (const category of categories) {
-    const option = createElement("option", "", category);
-    option.value = category;
-    pdfCategoryFilter.append(option);
-  }
 }
 
 function getArticleCategory(article) {
@@ -354,42 +340,6 @@ function renderArticleSearchResults() {
   for (const article of matches) articleList.append(renderArticleCard(article));
 }
 
-function renderPdfs() {
-  const query = pdfSearch.value.trim().toLocaleLowerCase("pt-BR");
-  const category = pdfCategoryFilter.value;
-  const materials = catalog.pdfs.filter((material) => {
-    const searchableText = [material.title, material.author, material.category]
-      .filter(Boolean)
-      .join(" ")
-      .toLocaleLowerCase("pt-BR");
-    return searchableText.includes(query) && (!category || material.category === category);
-  });
-
-  pdfList.replaceChildren();
-  pdfCount.textContent = String(catalog.pdfs.length);
-
-  if (materials.length === 0) {
-    const empty = createElement("p", "pdf-empty", catalog.pdfs.length ? "Nenhum PDF corresponde à busca." : "Novos materiais de estudo estarão disponíveis em breve.");
-    pdfList.append(empty);
-    return;
-  }
-
-  for (const material of materials) {
-    const card = createElement("article", "material-card");
-    const symbol = createElement("span", "pdf-symbol", "PDF");
-    const info = createElement("div", "material-info");
-    const title = createElement("h3", "", material.title);
-    const detail = createElement("p", "", [material.author, material.category].filter(Boolean).join(" · "));
-    const download = createElement("a", "material-download", "Baixar PDF ↓");
-    info.append(title, detail);
-    download.href = new URL(material.file, siteRoot).href;
-    download.setAttribute("download", "");
-    download.setAttribute("aria-label", `Baixar PDF: ${material.title}`);
-    card.append(symbol, info, download);
-    pdfList.append(card);
-  }
-}
-
 articleSearch.addEventListener("input", renderArticleSearchResults);
 historyFlowOpen.addEventListener("click", () => {
   populateHistoryFlow();
@@ -420,8 +370,4 @@ articleBreadcrumbs.addEventListener("click", (event) => {
   document.querySelector(".article-library").scrollIntoView({ behavior: "smooth", block: "start" });
 });
 window.addEventListener("popstate", renderArticles);
-pdfSearch.addEventListener("input", renderPdfs);
-pdfCategoryFilter.addEventListener("change", renderPdfs);
-populatePdfCategoryFilter();
 renderArticles();
-renderPdfs();

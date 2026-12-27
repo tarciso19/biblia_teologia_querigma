@@ -852,7 +852,114 @@ window.casaDaPalavraCatalogo = {
     "São Tomás de Aquino",
   ],
   pdfs: [
-    // { title: "Título da publicação", author: "Autor", category: "Suma Teológica", file: "materiais/pdfs/publicacao.pdf" },
+    {
+      title: "A história que a bíblia conta",
+      url: "https://onedrive.live.com/personal/ccba6afbb20bff8b/Documents/Projetos%20de%20Deus/B%C3%ADblia,%20Telologia%20e%20Querigma/PDFs/A%20hist%C3%B3ria%20que%20a%20b%C3%ADblia%20conta.pdf?CT=1798404433355&OR=ItemsView",
+      summary: "Panorama geral da história da salvação e de Israel na Bíblia; aliança, patriarcas, êxodo, monarquia, exílio, profetas, Novo Testamento, história sagrada, contexto histórico.",
+      coverImage: "images/a_historia_que_a_biblia_conta.png"
+    },
+    {
+      title: "A Páscoa",
+      url: "https://onedrive.live.com/personal/ccba6afbb20bff8b/Documents/Projetos%20de%20Deus/B%C3%ADblia,%20Telologia%20e%20Querigma/PDFs/A%20Páscoa.pdf?CT=1798404433355&OR=ItemsView",
+      summary: "Estudo sobre a Páscoa judaica e cristã; libertação do Egito, cordeiro pascal, êxodo, passagens bíblicas, sentido soteriológico, mistério pascal, Cristo como Cordeiro.",
+      coverImage: "images/a_pascoa.png"
+    },
+    {
+      title: "Atos dos apóstolos e as comunidades cristãs",
+      url: "https://onedrive.live.com/personal/ccba6afbb20bff8b/Documents/Projetos%20de%20Deus/B%C3%ADblia,%20Telologia%20e%20Querigma/PDFs/Atos%20dos%20apóstolos%20e%20as%20comunidades%20cristãs.pdf?CT=1798404433355&OR=ItemsView",
+      summary: "Estudo sobre o livro de Atos dos Apóstolos e o surgimento das primeiras comunidades cristãs; Pentecostes, missão de Paulo, testemunho, vida fraterna, koinonia, Igreja primitiva.",
+      coverImage: "images/atos_dos_apostolos_e_as_comunidades_cristas.png"
+    },
+    {
+      title: "Em nenhum outro há Salvação",
+      url: "https://onedrive.live.com/personal/ccba6afbb20bff8b/Documents/Projetos%20de%20Deus/B%C3%ADblia,%20Telologia%20e%20Querigma/PDFs/Em%20nenhum%20outro%20há%20Salvação.pdf?CT=1798404433355&OR=ItemsView",
+      summary: "Slides de formação teológica sobre o querigma e a salvação em Cristo; unicidade de Jesus, redenção, pecado e salvação, senhorio de Cristo, fé e conversão.",
+      coverImage: "images/em_nenhum_outro_ha_salvacao.png"
+    },
+    {
+      title: "Fariseus e Saduceus",
+      url: "https://onedrive.live.com/personal/ccba6afbb20bff8b/Documents/Projetos%20de%20Deus/B%C3%ADblia,%20Telologia%20e%20Querigma/PDFs/Fariseus%20e%20Saduceus.pdf?CT=1798404433355&OR=ItemsView",
+      summary: "Estudo sobre os grupos religiosos do judaísmo no tempo de Jesus; fariseus, saduceus, escribas, tradição oral, ressurreição, lei, Templo, contexto do Novo Testamento.",
+      coverImage: "images/fariseus_e_saduceus.png"
+    },
+    {
+      title: "Fundamentos Bíblicos e Teológicos da Vida Fraterna",
+      url: "https://onedrive.live.com/personal/ccba6afbb20bff8b/Documents/Projetos%20de%20Deus/B%C3%ADblia,%20Telologia%20e%20Querigma/PDFs/Fundamentos%20Bíblicos%20e%20Teológicos%20da%20Vida%20Fraterna.pdf?CT=1798404433355&OR=ItemsView",
+      summary: "Fundamentos bíblicos e teológicos da comunhão e da vida fraterna na Igreja; comunhão trinitária, koinonia, partilha, vida cristã, amor ao próximo, comunidade.",
+      coverImage: "images/fundamentos_biblicos_e_teologicos_da_vida_fraterna.png"
+    },
+    {
+      title: "Maria - nova criação, arca da aliança e o velo de gedeão",
+      url: "https://onedrive.live.com/personal/ccba6afbb20bff8b/Documents/Projetos%20de%20Deus/B%C3%ADblia,%20Telologia%20e%20Querigma/PDFs/Maria%20-%20nova%20criação,%20arca%20da%20aliança%20e%20o%20velo%20de%20gedeão.pdf?CT=1798404433355&OR=ItemsView",
+      summary: "Estudo mariológico e tipológico sobre a Virgem Maria; nova criação, Arca da Aliança, velo de Gideão, figura de Maria no Antigo Testamento, tipologia bíblica, salvação.",
+      coverImage: "images/maria_-_nova_criacao__arca_da_alianca_e_o_velo_de_gedeao.png"
+    },
+    {
+      title: "Milagres - A cura da sogra de Pedro Mc 1, 29-31",
+      url: "https://onedrive.live.com/personal/ccba6afbb20bff8b/Documents/Projetos%20de%20Deus/B%C3%ADblia,%20Telologia%20e%20Querigma/PDFs/Milagres%20-%20A%20cura%20da%20sogra%20de%20Pedro%20Mc%201,%2029-31.pdf?CT=1798404433355&OR=ItemsView",
+      summary: "Estudo exegético e pastoral sobre o milagre da cura da sogra de Pedro em Marcos 1,29-31; serviço, diakonia, cura, milagres de Jesus, fé cristã.",
+      coverImage: "images/milagres_-_a_cura_da_sogra_de_pedro_mc_1__29-31.png"
+    },
+    {
+      title: "Milagres - A cura do Leproso Mc 1, 40-45",
+      url: "https://onedrive.live.com/personal/ccba6afbb20bff8b/Documents/Projetos%20de%20Deus/B%C3%ADblia,%20Telologia%20e%20Querigma/PDFs/Milagres%20-%20A%20cura%20do%20Leproso%20Mc%201,%2040-45.pdf?CT=1798404433355&OR=ItemsView",
+      summary: "Estudo exegético e pastoral sobre a cura do leproso em Marcos 1,40-45; lepra, impureza ritual, compaixão de Jesus, toque curador, margem e centro.",
+      coverImage: "images/milagres_-_a_cura_do_leproso_mc_1__40-45.png"
+    },
+    {
+      title: "O fogo que não se apaga - 2 Mc 1, 19-23",
+      url: "https://onedrive.live.com/personal/ccba6afbb20bff8b/Documents/Projetos%20de%20Deus/B%C3%ADblia,%20Telologia%20e%20Querigma/PDFs/O%20fogo%20que%20não%20se%20apaga%20-%202%20Mc%201,%2019-23.pdf?CT=1798404433355&OR=ItemsView",
+      summary: "Estudo sobre o episódio do fogo sagrado em 2 Macabeus 1,19-23; Neemias, altar, sacrifício, purificação do Templo, história deuterocanônica, perseguição e fidelidade.",
+      coverImage: "images/o_fogo_que_nao_se_apaga_-_2_mc_1__19-23.png"
+    },
+    {
+      title: "O Getsêmani",
+      url: "https://onedrive.live.com/personal/ccba6afbb20bff8b/Documents/Projetos%20de%20Deus/B%C3%ADblia,%20Telologia%20e%20Querigma/PDFs/O%20Getsêmani.pdf?CT=1798404433355&OR=ItemsView",
+      summary: "Meditação e estudo bíblico sobre a agonia de Jesus no Getsêmani; oração no Horto, paixão de Jesus, vontade do Pai, cálice, vigilância, entrega total.",
+      coverImage: "images/o_getsemani.png"
+    },
+    {
+      title: "O Mistério da Felicidade",
+      url: "https://onedrive.live.com/personal/ccba6afbb20bff8b/Documents/Projetos%20de%20Deus/B%C3%ADblia,%20Telologia%20e%20Querigma/PDFs/O%20Mistério%20da%20Felicidade.pdf?CT=1798404433355&OR=ItemsView",
+      summary: "Reflexão bíblico-teológica sobre a verdadeira felicidade e as Bem-Aventuranças; sentido da vida, beatitudes, reino dos céus, alegria cristã, conversão.",
+      coverImage: "images/o_misterio_da_felicidade.png"
+    },
+    {
+      title: "Os números na Bíblia",
+      url: "https://onedrive.live.com/personal/ccba6afbb20bff8b/Documents/Projetos%20de%20Deus/B%C3%ADblia,%20Telologia%20e%20Querigma/PDFs/Os%20números%20na%20Bíblia.pdf?CT=1798404433355&OR=ItemsView",
+      summary: "Estudo sobre a simbologia dos números sagrados na Bíblia; número sete, doze, quarenta, linguagem apocalíptica e numérica, sentido espiritual dos números.",
+      coverImage: "images/os_numeros_ba_biblia.png"
+    },
+    {
+      title: "Parábola do bom samaritano",
+      url: "https://onedrive.live.com/personal/ccba6afbb20bff8b/Documents/Projetos%20de%20Deus/B%C3%ADblia,%20Telologia%20e%20Querigma/PDFs/Parábola%20do%20bom%20samaritano.pdf?CT=1798404433355&OR=ItemsView",
+      summary: "Estudo exegético e pastoral da parábola do Bom Samaritano em Lucas 10; amor ao próximo, quem é meu próximo, misericórdia, sacerdote e levita, caminho de Jerusalém a Jericó.",
+      coverImage: "images/parabola_do_bom_samaritano.png"
+    },
+    {
+      title: "Parábola do semeador Lc 8, 4-15",
+      url: "https://onedrive.live.com/personal/ccba6afbb20bff8b/Documents/Projetos%20de%20Deus/B%C3%ADblia,%20Telologia%20e%20Querigma/PDFs/Parábola%20do%20semeador%20Lc%208,%204-15.pdf?CT=1798404433355&OR=ItemsView",
+      summary: "Estudo exegético da parábola do Semeador em Lucas 8,4-15; tipos de terreno, semente como a Palavra de Deus, corações abertos, frutificação espiritual.",
+      coverImage: "images/parabola_do_semeador_lc_8__4-15.png"
+    },
+    {
+      title: "Simbologia do livro de Daniel",
+      url: "https://onedrive.live.com/personal/ccba6afbb20bff8b/Documents/Projetos%20de%20Deus/B%C3%ADblia,%20Telologia%20e%20Querigma/PDFs/Simbologia%20do%20livro%20de%20Daniel.pdf?CT=1798404433355&OR=ItemsView",
+      summary: "Estudo sobre a simbologia, profecia e apocalíptica do livro de Daniel; impérios mundiais, estátua de Nabucodonosor, filho do homem, esperança na perseguição.",
+      coverImage: "images/simbologia_do_livro_de_daniel.png"
+    },
+    {
+      title: "São José na Bíblia",
+      url: "https://onedrive.live.com/personal/ccba6afbb20bff8b/Documents/Projetos%20de%20Deus/B%C3%ADblia,%20Telologia%20e%20Querigma/PDFs/São%20José%20na%20Bíblia.pdf?CT=1798404433355&OR=ItemsView",
+      summary: "Estudo bíblico sobre a figura de São José; pai adotivo de Jesus, homem justo, silêncio de José, sonhos, Sagrada Família, proteção do Menino Jesus.",
+      coverImage: "images/sao_jose_na_biblia.png"
+    },
+    {
+      title: "Universalismo da salvação dentro do Evangelho de Lucas",
+      url: "https://onedrive.live.com/personal/ccba6afbb20bff8b/Documents/Projetos%20de%20Deus/B%C3%ADblia,%20Telologia%20e%20Querigma/PDFs/Universalismo%20da%20salvação%20dentro%20do%20Evangelho%20de%20Lucas.pdf?CT=1798404433355&OR=ItemsView",
+      summary: "Estudo teológico sobre o universalismo da salvação no Evangelho de Lucas; abertura aos gentios, pobres, marginalizados, misericórdia universal de Deus em Cristo.",
+      coverImage: "images/universalismo_da_salvacao_dentro_do_evangelho_de_lucas.png"
+    }
   ],
   videos: [
     {
@@ -862,6 +969,8 @@ window.casaDaPalavraCatalogo = {
       category: "Fé e Conversão",
       embedUrl: "https://www.instagram.com/reel/DforDCNMlGd/embed/",
       link: "https://www.instagram.com/reel/DforDCNMlGd/",
+      transcription: "videos\\transcriptions\\49 - A videira e os frutos.txt",
+      audio: "videos\\transcriptions\\audio\\49 - A videira e os frutos.mp3" 
     },
     {
       id: "48",
@@ -870,6 +979,8 @@ window.casaDaPalavraCatalogo = {
       category: "Amor de Deus",
       embedUrl: "https://www.instagram.com/reel/DfEnUUvMDh9/embed/",
       link: "https://www.instagram.com/reel/DfEnUUvMDh9/",
+      transcription: "videos\\transcriptions\\48 - A oração sacerdotal e o amor de Jesus pelos imperfeitos.txt",
+      audio: "videos\\transcriptions\\audio\\48 - A oração sacerdotal e o amor de Jesus pelos imperfeitos.mp3"
     },
     {
       id: "47",
@@ -878,6 +989,8 @@ window.casaDaPalavraCatalogo = {
       category: "Amor de Deus",
       embedUrl: "https://www.instagram.com/reel/DeylTBxs1a6/embed/",
       link: "https://www.instagram.com/reel/DeylTBxs1a6/",
+      transcription: "videos\\transcriptions\\47 - O profeta Oseias e o amor incondicional de Deus por nós.txt",
+      audio: "videos\\transcriptions\\audio\\47 - O profeta Oseias e o amor incondicional de Deus por nós.mp3"
     },
     {
       id: "46",
@@ -886,6 +999,8 @@ window.casaDaPalavraCatalogo = {
       category: "Senhorio de Jesus",
       embedUrl: "https://www.instagram.com/reel/Dd8hUWtsnZ9/embed/",
       link: "https://www.instagram.com/reel/Dd8hUWtsnZ9/",
+      transcription: "videos\\transcriptions\\46 - Helenismo e o Martírio de Eleazar.txt",
+      audio: "videos\\transcriptions\\audio\\46 - Helenismo e o Martírio de Eleazar.mp3"
     },
     {
       id: "45",
@@ -894,6 +1009,8 @@ window.casaDaPalavraCatalogo = {
       category: "Senhorio de Jesus",
       embedUrl: "https://www.instagram.com/reel/Dc0bTbGMtHM/embed/",
       link: "https://www.instagram.com/reel/Dc0bTbGMtHM/",
+      transcription: "videos\\transcriptions\\45 - Potência, Ato e Senhorio de Jesus.txt",
+      audio: "videos\\transcriptions\\audio\\45 - Potência, Ato e Senhorio de Jesus.mp3"
     },
     {
       id: "44",
@@ -902,6 +1019,8 @@ window.casaDaPalavraCatalogo = {
       category: "Fé e Conversão",
       embedUrl: "https://www.instagram.com/p/Db-XF9Usg8w/embed/",
       link: "https://www.instagram.com/p/Db-XF9Usg8w/",
+      transcription: "videos\\transcriptions\\44 - O Espírito Santo e a conversão.txt",
+      audio: "videos\\transcriptions\\audio\\44 - O Espírito Santo e a conversão.mp3"
     },
     {
       id: "43",
@@ -910,6 +1029,8 @@ window.casaDaPalavraCatalogo = {
       category: "Batismo no Espírito Santo",
       embedUrl: "https://www.instagram.com/p/DLuPIKVOhBQ/embed/",
       link: "https://www.instagram.com/p/DLuPIKVOhBQ/",
+      transcription: "videos\\transcriptions\\43 - Gedeão e o Espírito Santo.txt",
+      audio: "videos\\transcriptions\\audio\\43 - Gedeão e o Espírito Santo.mp3"
     },
     {
       id: "42",
@@ -918,6 +1039,8 @@ window.casaDaPalavraCatalogo = {
       category: "Fé e Conversão",
       embedUrl: "https://www.instagram.com/reel/DdJKOYWsXE-/embed/",
       link: "https://www.instagram.com/reel/DdJKOYWsXE-/",
+      transcription: "videos\\transcriptions\\42 - Como dar sentido ao sofrimento?.txt",
+      audio: "videos\\transcriptions\\audio\\42 - Como dar sentido ao sofrimento?.mp3"
     },
     {
       id: "41",
@@ -926,6 +1049,8 @@ window.casaDaPalavraCatalogo = {
       category: "Amor de Deus",
       embedUrl: "https://www.instagram.com/reel/DakOdvtswin/embed/",
       link: "https://www.instagram.com/reel/DakOdvtswin/",
+      transcription: "videos\\transcriptions\\41 - A cura de um leproso e um Deus que assume o nosso lugar.txt",
+      audio: "videos\\transcriptions\\audio\\41 - A cura de um leproso e um Deus que assume o nosso lugar.mp3"
     },
     {
       id: "40",
@@ -934,6 +1059,8 @@ window.casaDaPalavraCatalogo = {
       category: "Fé e Conversão",
       embedUrl: "https://www.instagram.com/reel/DaSYxAtMwrL/embed/",
       link: "https://www.instagram.com/reel/DaSYxAtMwrL/",
+      transcription: "videos\\transcriptions\\40 - Jesus, o quarto homem da fornalha.txt",
+      audio: "videos\\transcriptions\\audio\\40 - Jesus, o quarto homem da fornalha.mp3"
     },
     {
       id: "39",
@@ -942,6 +1069,8 @@ window.casaDaPalavraCatalogo = {
       category: "Fé e Conversão",
       embedUrl: "https://www.instagram.com/reel/DaALSxWsWme/embed/",
       link: "https://www.instagram.com/reel/DaALSxWsWme/",
+      transcription: "videos\\transcriptions\\39 - A intercessão dos santos: bases bíblicas.txt",
+      audio: "videos\\transcriptions\\audio\\39 - A intercessão dos santos: bases bíblicas.mp3"
     },
     {
       id: "38",
@@ -950,6 +1079,8 @@ window.casaDaPalavraCatalogo = {
       category: "Batismo no Espírito Santo",
       embedUrl: "https://www.instagram.com/reel/DZeyyRKMTVm/embed/",
       link: "https://www.instagram.com/reel/DZeyyRKMTVm/",
+      transcription: "videos\\transcriptions\\38 - Bezeleel e o Espírito Santo.txt",
+      audio: "videos\\transcriptions\\audio\\38 - Bezeleel e o Espírito Santo.mp3"
     },
     {
       id: "37",
@@ -958,6 +1089,8 @@ window.casaDaPalavraCatalogo = {
       category: "Fé e Conversão",
       embedUrl: "https://www.instagram.com/reel/DZKHwSqsLBS/embed/",
       link: "https://www.instagram.com/reel/DZKHwSqsLBS/",
+      transcription: "videos\\transcriptions\\37 - Frio ou quente, morno eu vomito.txt",
+      audio: "videos\\transcriptions\\audio\\37 - Frio ou quente, morno eu vomito.mp3"
     },
     {
       id: "36",
@@ -966,6 +1099,8 @@ window.casaDaPalavraCatalogo = {
       category: "Amor aos irmãos",
       embedUrl: "https://www.instagram.com/reel/DYmFmNHsEGb/embed/",
       link: "https://www.instagram.com/reel/DYmFmNHsEGb/",
+      transcription: "videos\\transcriptions\\36 - Pentecostes e a antibabel.txt",
+      audio: "videos\\transcriptions\\audio\\36 - Pentecostes e a antibabel.mp3"
     },
     {
       id: "35",
@@ -974,6 +1109,8 @@ window.casaDaPalavraCatalogo = {
       category: "Fé e Conversão",
       embedUrl: "https://www.instagram.com/reel/DYCAjQ3M0K8/embed/",
       link: "https://www.instagram.com/reel/DYCAjQ3M0K8/",
+      transcription: "videos\\transcriptions\\35 - A provação e a imagem e semelhança de Deus.txt",
+      audio: "videos\\transcriptions\\audio\\35 - A provação e a imagem e semelhança de Deus.mp3"
     },
     {
       id: "34",
@@ -982,6 +1119,8 @@ window.casaDaPalavraCatalogo = {
       category: "Pecado e Salvação",
       embedUrl: "https://www.instagram.com/reel/DXv_PBmsSvZ/embed/",
       link: "https://www.instagram.com/reel/DXv_PBmsSvZ/",
+      transcription: "videos\\transcriptions\\34 - Jesus, a festa dos tabernáculos e a água que sacia nossa sede.txt",
+      audio: "videos\\transcriptions\\audio\\34 - Jesus, a festa dos tabernáculos e a água que sacia nossa sede.mp3"
     },
     {
       id: "33",
@@ -990,6 +1129,8 @@ window.casaDaPalavraCatalogo = {
       category: "Pecado e Salvação",
       embedUrl: "https://www.instagram.com/reel/DXgjaICDIxL/embed/",
       link: "https://www.instagram.com/reel/DXgjaICDIxL/",
+      transcription: "videos\\transcriptions\\33 - O que é a eternidade.txt",
+      audio: "videos\\transcriptions\\audio\\33 - O que é a eternidade.mp3"
     },
     {
       id: "32",
@@ -998,6 +1139,8 @@ window.casaDaPalavraCatalogo = {
       category: "Pecado e Salvação",
       embedUrl: "https://www.instagram.com/reel/DW6BENSjHm2/embed/",
       link: "https://www.instagram.com/reel/DW6BENSjHm2/",
+      transcription: "videos\\transcriptions\\32 - Por que Jesus quando apareceu ressuscitado à Maria Madalena disse: não me toques?.txt",
+      audio: "videos\\transcriptions\\audio\\32 - Por que Jesus quando apareceu ressuscitado à Maria Madalena disse: não me toques?.mp3"
     },
     {
       id: "31",
@@ -1006,6 +1149,8 @@ window.casaDaPalavraCatalogo = {
       category: "Pecado e Salvação",
       embedUrl: "https://www.instagram.com/reel/DWlWi2pDGaF/embed/",
       link: "https://www.instagram.com/reel/DWlWi2pDGaF/",
+      transcription: "videos\\transcriptions\\31 - Por que Jesus recebeu vinagre na cruz?.txt",
+      audio: "videos\\transcriptions\\audio\\31 - Por que Jesus recebeu vinagre na cruz?.mp3"
     },
     {
       id: "30",
@@ -1014,6 +1159,8 @@ window.casaDaPalavraCatalogo = {
       category: "Pecado e Salvação",
       embedUrl: "https://www.instagram.com/reel/DWgQTDajGof/embed/",
       link: "https://www.instagram.com/reel/DWgQTDajGof/",
+      transcription: "videos\\transcriptions\\30 - O que significa Hosana e Bendito o que vem em nome do Senhor?.txt",
+      audio: "videos\\transcriptions\\audio\\30 - O que significa Hosana e Bendito o que vem em nome do Senhor?.mp3"
     },
     {
       id: "29",
@@ -1022,6 +1169,8 @@ window.casaDaPalavraCatalogo = {
       category: "Senhorio de Jesus",
       embedUrl: "https://www.instagram.com/reel/DWYe9sODEHU/embed/",
       link: "https://www.instagram.com/reel/DWYe9sODEHU/",
+      transcription: "videos\\transcriptions\\29 - Deus nunca está atrasado: a ressurreição de Lázaro.txt",
+      audio: "videos\\transcriptions\\audio\\29 - Deus nunca está atrasado: a ressurreição de Lázaro.mp3"
     },
     {
       id: "28",
@@ -1030,6 +1179,8 @@ window.casaDaPalavraCatalogo = {
       category: "Pecado e Salvação",
       embedUrl: "https://www.instagram.com/reel/DWD2IhnjKBx/embed/",
       link: "https://www.instagram.com/reel/DWD2IhnjKBx/",
+      transcription: "videos\\transcriptions\\28 - São José e o Messias.txt",
+      audio: "videos\\transcriptions\\audio\\28 - São José e o Messias.mp3"
     },
     {
       id: "27",
@@ -1038,6 +1189,8 @@ window.casaDaPalavraCatalogo = {
       category: "Fé e Conversão",
       embedUrl: "https://www.instagram.com/reel/DVNw1fuDCkM/embed/",
       link: "https://www.instagram.com/reel/DVNw1fuDCkM/",
+      transcription: "videos\\transcriptions\\27 - Por que nem sempre Deus atende às nossas orações?.txt",
+      audio: "videos\\transcriptions\\audio\\27 - Por que nem sempre Deus atende às nossas orações?.mp3"
     },
     {
       id: "26",
@@ -1046,6 +1199,8 @@ window.casaDaPalavraCatalogo = {
       category: "Fé e Conversão",
       embedUrl: "https://www.instagram.com/reel/DU7vB7BjCqC/embed/",
       link: "https://www.instagram.com/reel/DU7vB7BjCqC/",
+      transcription: "videos\\transcriptions\\26 - Quaresma, conversão e cabo de guerra.txt",
+      audio: "videos\\transcriptions\\audio\\26 - Quaresma, conversão e cabo de guerra.mp3"
     },
     {
       id: "25",
@@ -1054,6 +1209,8 @@ window.casaDaPalavraCatalogo = {
       category: "Pecado e Salvação",
       embedUrl: "https://www.instagram.com/reel/DUp99kMjKAW/embed/",
       link: "https://www.instagram.com/reel/DUp99kMjKAW/",
+      transcription: "videos\\transcriptions\\25 - Jesus e o jumentinho na entrada de Jerusalém.txt",
+      audio: "videos\\transcriptions\\audio\\25 - Jesus e o jumentinho na entrada de Jerusalém.mp3"
     },
     {
       id: "24",
@@ -1062,6 +1219,8 @@ window.casaDaPalavraCatalogo = {
       category: "Fé e Conversão",
       embedUrl: "https://www.instagram.com/reel/DUXsplSjGVz/embed/",
       link: "https://www.instagram.com/reel/DUXsplSjGVz/",
+      transcription: "videos\\transcriptions\\24 - Vontade de divina: manifesta e de beneplácito.txt",
+      audio: "videos\\transcriptions\\audio\\24 - Vontade de divina: manifesta e de beneplácito.mp3"
     },
     {
       id: "23",
@@ -1070,6 +1229,8 @@ window.casaDaPalavraCatalogo = {
       category: "Senhorio de Jesus",
       embedUrl: "https://www.instagram.com/reel/DTzuTA7jOU3/embed/",
       link: "https://www.instagram.com/reel/DTzuTA7jOU3/",
+      transcription: "videos\\transcriptions\\23 - Os 5 maridos da samaritana.txt",
+      audio: "videos\\transcriptions\\audio\\23 - Os 5 maridos da samaritana.mp3"
     },
     {
       id: "22",
@@ -1078,6 +1239,8 @@ window.casaDaPalavraCatalogo = {
       category: "Senhorio de Jesus",
       embedUrl: "https://www.instagram.com/reel/DSrtt37DP8P/embed/",
       link: "https://www.instagram.com/reel/DSrtt37DP8P/",
+      transcription: "videos\\transcriptions\\22 - O Natal, o sim de Jesus e o ato humano de Deus.txt",
+      audio: "videos\\transcriptions\\audio\\22 - O Natal, o sim de Jesus e o ato humano de Deus.mp3"
     },
     {
       id: "21",
@@ -1086,6 +1249,8 @@ window.casaDaPalavraCatalogo = {
       category: "Amor de Deus",
       embedUrl: "https://www.instagram.com/reel/DSZiPbljIEp/embed/",
       link: "https://www.instagram.com/reel/DSZiPbljIEp/",
+      transcription: "videos\\transcriptions\\21 - Os pastores e a visita ao Salvador.txt",
+      audio: "videos\\transcriptions\\audio\\21 - Os pastores e a visita ao Salvador.mp3"
     },
     {
       id: "20",
@@ -1094,6 +1259,8 @@ window.casaDaPalavraCatalogo = {
       category: "Pecado e Salvação",
       embedUrl: "https://www.instagram.com/reel/DR1k_KQDCd4/embed/",
       link: "https://www.instagram.com/reel/DR1k_KQDCd4/",
+      transcription: "videos\\transcriptions\\20 - O Natal e a expectativa pelo Filho de Davi.txt",
+      audio: "videos\\transcriptions\\audio\\20 - O Natal e a expectativa pelo Filho de Davi.mp3"
     },
     {
       id: "19",
@@ -1102,6 +1269,8 @@ window.casaDaPalavraCatalogo = {
       category: "Amor de Deus",
       embedUrl: "https://www.instagram.com/reel/DRO4YfcDKTF/embed/",
       link: "https://www.instagram.com/reel/DRO4YfcDKTF/",
+      transcription: "videos\\transcriptions\\19 - A multiplicação e a liberdade do homem.txt",
+      audio: "videos\\transcriptions\\audio\\19 - A multiplicação e a liberdade do homem.mp3"
     },
     {
       id: "18",
@@ -1110,6 +1279,8 @@ window.casaDaPalavraCatalogo = {
       category: "Pecado e Salvação",
       embedUrl: "https://www.instagram.com/reel/DQ_bjLwjHMS/embed/",
       link: "https://www.instagram.com/reel/DQ_bjLwjHMS/",
+      transcription: "videos\\transcriptions\\18 - Por que Jesus é chamado de Filho do Homem?.txt",
+      audio: "videos\\transcriptions\\audio\\18 - Por que Jesus é chamado de Filho do Homem?.mp3"
     },
     {
       id: "17",
@@ -1118,6 +1289,8 @@ window.casaDaPalavraCatalogo = {
       category: "Fé e Conversão",
       embedUrl: "https://www.instagram.com/reel/DQtfiEtDKqm/embed/",
       link: "https://www.instagram.com/reel/DQtfiEtDKqm/",
+      transcription: "videos\\transcriptions\\17 - A impenitência final e a graça de ter uma boa morte.txt",
+      audio: "videos\\transcriptions\\audio\\17 - A impenitência final e a graça de ter uma boa morte.mp3"
     },
     {
       id: "16",
@@ -1126,6 +1299,8 @@ window.casaDaPalavraCatalogo = {
       category: "Senhorio de Jesus",
       embedUrl: "https://www.instagram.com/reel/DQbXgU1jvWx/embed/",
       link: "https://www.instagram.com/reel/DQbXgU1jvWx/",
+      transcription: "videos\\transcriptions\\16 - Jesus, menor e igual ao Pai? Como?.txt",
+      audio: "videos\\transcriptions\\audio\\16 - Jesus, menor e igual ao Pai? Como?.mp3"
     },
     {
       id: "15",
@@ -1134,6 +1309,8 @@ window.casaDaPalavraCatalogo = {
       category: "Fé e Conversão",
       embedUrl: "https://www.instagram.com/reel/DQJcyJyAJ9G/embed/",
       link: "https://www.instagram.com/reel/DQJcyJyAJ9G/",
+      transcription: "videos\\transcriptions\\15 - O convite ao banquete e a justa medida: Lc 14, 16-24.txt",
+      audio: "videos\\transcriptions\\audio\\15 - O convite ao banquete e a justa medida: Lc 14, 16-24.mp3"
     },
     {
       id: "14",
@@ -1142,6 +1319,8 @@ window.casaDaPalavraCatalogo = {
       category: "Fé e Conversão",
       embedUrl: "https://www.instagram.com/reel/DPlRoRkjlmm/embed/",
       link: "https://www.instagram.com/reel/DPlRoRkjlmm/",
+      transcription: "videos\\transcriptions\\14 - Jesus tinha fé?.txt",
+      audio: "videos\\transcriptions\\audio\\14 - Jesus tinha fé?.mp3"
     },
     {
       id: "13",
@@ -1150,6 +1329,8 @@ window.casaDaPalavraCatalogo = {
       category: "Senhorio de Jesus",
       embedUrl: "https://www.instagram.com/reel/DP3W5jRkS5r/embed/",
       link: "https://www.instagram.com/reel/DP3W5jRkS5r/",
+      transcription: "videos\\transcriptions\\13 - As 10 pragas do Egito.txt",
+      audio: "videos\\transcriptions\\audio\\13 - As 10 pragas do Egito.mp3"
     },
     {
       id: "12",
@@ -1158,6 +1339,8 @@ window.casaDaPalavraCatalogo = {
       category: "Fé e Conversão",
       embedUrl: "https://www.instagram.com/reel/DPTcNPejF1J/embed/",
       link: "https://www.instagram.com/reel/DPTcNPejF1J/",
+      transcription: "videos\\transcriptions\\12 - Por que devemos falar com Deus?.txt",
+      audio: "videos\\transcriptions\\audio\\12 - Por que devemos falar com Deus?.mp3"
     },
     {
       id: "11",
@@ -1166,6 +1349,8 @@ window.casaDaPalavraCatalogo = {
       category: "Senhorio de Jesus",
       embedUrl: "https://www.instagram.com/reel/DPBQcG3DoEJ/embed/",
       link: "https://www.instagram.com/reel/DPBQcG3DoEJ/",
+      transcription: "videos\\transcriptions\\11 - Da posse à entrega: a lei e o senhorio de Jesus.txt",
+      audio: "videos\\transcriptions\\audio\\11 - Da posse à entrega: a lei e o senhorio de Jesus.mp3"
     },
     {
       id: "10",
@@ -1174,6 +1359,8 @@ window.casaDaPalavraCatalogo = {
       category: "Pecado e Salvação",
       embedUrl: "https://www.instagram.com/reel/DOvN9gHDuic/embed/",
       link: "https://www.instagram.com/reel/DOvN9gHDuic/",
+      transcription: "videos\\transcriptions\\10 - Justiça de Deus e preço de sangue.txt",
+      audio: "videos\\transcriptions\\audio\\10 - Justiça de Deus e preço de sangue.mp3"
     },
     {
       id: "9",
@@ -1182,6 +1369,8 @@ window.casaDaPalavraCatalogo = {
       category: "Fé e Conversão",
       embedUrl: "https://www.instagram.com/reel/DN5Il7rjp7T/embed/",
       link: "https://www.instagram.com/reel/DN5Il7rjp7T/",
+      transcription: "videos\\transcriptions\\9 - Ezequias e uma lição sobre confiança.txt",
+      audio: "videos\\transcriptions\\audio\\9 - Ezequias e uma lição sobre confiança.mp3"
     },
     {
       id: "8",
@@ -1190,6 +1379,8 @@ window.casaDaPalavraCatalogo = {
       category: "Amor de Deus",
       embedUrl: "https://www.instagram.com/reel/DNnILS0uXt4/embed/",
       link: "https://www.instagram.com/reel/DNnILS0uXt4/",
+      transcription: "videos\\transcriptions\\8 - Ansiedade e Reino dos Céus.txt",
+      audio: "videos\\transcriptions\\audio\\8 - Ansiedade e Reino dos Céus.mp3"
     },
     {
       id: "7",
@@ -1198,6 +1389,8 @@ window.casaDaPalavraCatalogo = {
       category: "Maria",
       embedUrl: "https://www.instagram.com/reel/DNDE7HQOBo_/embed/",
       link: "https://www.instagram.com/reel/DNDE7HQOBo_/",
+      transcription: "videos\\transcriptions\\7 - Maria, arca da aliança: parte 1.txt",
+      audio: "videos\\transcriptions\\audio\\7 - Maria, arca da aliança: parte 1.mp3"
     },
     {
       id: "6",
@@ -1206,6 +1399,8 @@ window.casaDaPalavraCatalogo = {
       category: "Maria",
       embedUrl: "https://www.instagram.com/reel/DNFwYLbuu04/embed/",
       link: "https://www.instagram.com/reel/DNFwYLbuu04/",
+      transcription: "videos\\transcriptions\\6 - Maria, arca da aliança: parte 2.txt",
+      audio: "videos\\transcriptions\\audio\\6 - Maria, arca da aliança: parte 2.mp3"
     },
     {
       id: "5",
@@ -1214,6 +1409,8 @@ window.casaDaPalavraCatalogo = {
       category: "Maria",
       embedUrl: "https://www.instagram.com/reel/DNVHM6nuEwL/embed/",
       link: "https://www.instagram.com/reel/DNVHM6nuEwL/",
+      transcription: "videos\\transcriptions\\5 - Maria, arca da aliança: parte 3.txt",
+      audio: "videos\\transcriptions\\audio\\5 - Maria, arca da aliança: parte 3.mp3"
     },
     {
       id: "4",
@@ -1222,6 +1419,8 @@ window.casaDaPalavraCatalogo = {
       category: "Amor aos irmãos",
       embedUrl: "https://www.instagram.com/reel/DMxsTAkMrq3/embed/",
       link: "https://www.instagram.com/reel/DMxsTAkMrq3/",
+      transcription: "videos\\transcriptions\\4 - Temos dado ao outro aquilo que ele merece?.txt",
+      audio: "videos\\transcriptions\\audio\\4 - Temos dado ao outro aquilo que ele merece?.mp3"
     },
     {
       id: "3",
@@ -1230,6 +1429,8 @@ window.casaDaPalavraCatalogo = {
       category: "Fé e Conversão",
       embedUrl: "https://www.instagram.com/reel/DMfqfKYshYP/embed/",
       link: "https://www.instagram.com/reel/DMfqfKYshYP/",
+      transcription: "videos\\transcriptions\\3 - Afinal, o que é seguir a Cristo?.txt",
+      audio: "videos\\transcriptions\\audio\\3 - Afinal, o que é seguir a Cristo?.mp3"
     },
     {
       id: "2",
@@ -1238,6 +1439,8 @@ window.casaDaPalavraCatalogo = {
       category: "Pecado e Salvação",
       embedUrl: "https://www.instagram.com/reel/DMLuyUmv1Cc/embed/",
       link: "https://www.instagram.com/reel/DMLuyUmv1Cc/",
+      transcription: "videos\\transcriptions\\2 - A profundidade da alma e o purgatório antes da morte.txt",
+      audio: "videos\\transcriptions\\audio\\2 - A profundidade da alma e o purgatório antes da morte.mp3"
     },
     {
       id: "1",
@@ -1246,6 +1449,8 @@ window.casaDaPalavraCatalogo = {
       category: "Amor de Deus",
       embedUrl: "https://www.instagram.com/reel/DMAS7loOp6x/embed/",
       link: "https://www.instagram.com/reel/DMAS7loOp6x/",
+      transcription: "videos\\transcriptions\\1 - As bodas de caná e a nova criação.txt",
+      audio: "videos\\transcriptions\\audio\\1 - As bodas de caná e a nova criação.mp3"
     },
   ],
   videoCategories: [

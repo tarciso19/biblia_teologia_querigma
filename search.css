@@ -1,0 +1,217 @@
+/* Background images styling for home-page based on attached artwork */
+body.home-page {
+  background-color: #231f1f;
+  background-image: linear-gradient(rgba(35, 31, 31, 0.82), rgba(35, 31, 31, 0.88)), 
+                    url("images/bg-saints.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  color: #f7f4ec;
+}
+
+/* Ensure header and text adapt gracefully over dark background */
+body.home-page .site-header {
+  border-bottom-color: rgba(247, 244, 236, 0.15);
+  background: rgba(35, 31, 31, 0.9);
+  backdrop-filter: blur(8px);
+}
+
+body.home-page .site-header .brand,
+body.home-page .site-header .site-nav a {
+  color: #f7f4ec;
+}
+
+body.home-page .site-header .site-nav a:hover,
+body.home-page .site-header .site-nav a[aria-current="page"] {
+  color: #e5c99a;
+}
+
+body.home-page .site-header .nav-cta {
+  border-color: rgba(247, 244, 236, 0.4);
+  color: #f7f4ec;
+}
+
+body.home-page .site-header .nav-cta:hover {
+  background: #713844;
+  border-color: #713844;
+}
+
+body.home-page .home-intro h1 {
+  color: #f7f4ec;
+}
+
+body.home-page .home-intro h1 em {
+  color: #e5c99a;
+}
+
+body.home-page .home-intro > p:last-child,
+body.home-page .home-footnote {
+  color: rgba(247, 244, 236, 0.75);
+}
+
+body.home-page .home-footnote span {
+  color: #e5c99a;
+}
+
+body.home-page .updates-signup {
+  background: rgba(68, 42, 52, 0.92);
+  border-left-color: #e5c99a;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+/* Global Search Section Styles */
+.home-search-section {
+  margin: 0 7.2% 50px;
+  padding: 40px;
+  background: rgba(35, 31, 31, 0.88);
+  border: 1px solid rgba(229, 201, 154, 0.25);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.4);
+}
+
+.global-search-container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.global-search-header {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.global-search-header h2 {
+  font-family: var(--serif);
+  font-size: clamp(28px, 4vw, 42px);
+  color: #f7f4ec;
+  margin: 10px 0 8px;
+}
+
+.global-search-subtitle {
+  color: rgba(247, 244, 236, 0.8);
+  font-size: 14px;
+  margin: 0;
+}
+
+.global-search-box-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 24px;
+}
+
+.global-search-input-box {
+  width: 100%;
+  max-width: 720px;
+  min-height: 56px;
+  padding: 0 18px;
+  background: rgba(247, 244, 236, 0.95);
+  border: 2px solid #b18a50;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--ink);
+  transition: border-color .2s, box-shadow .2s;
+}
+
+.global-search-input-box:focus-within {
+  border-color: #e5c99a;
+  box-shadow: 0 0 0 4px rgba(177, 138, 80, 0.25);
+}
+
+.global-search-input-box input {
+  flex: 1;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  font-size: 15px;
+  color: #292528;
+}
+
+.global-search-input-box input::placeholder {
+  color: #77706c;
+}
+
+.global-search-clear {
+  background: transparent;
+  border: 0;
+  color: #77706c;
+  cursor: pointer;
+  font-size: 16px;
+  padding: 4px 8px;
+}
+
+.global-search-clear:hover {
+  color: #713844;
+}
+
+.global-search-results {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  max-height: 520px;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #b18a50 rgba(255,255,255,0.1);
+}
+
+.global-search-result-item {
+  padding: 18px 22px;
+  background: rgba(247, 244, 236, 0.95);
+  color: #292528;
+  border-left: 4px solid #713844;
+  text-decoration: none;
+  display: block;
+  transition: transform .2s, background .2s;
+}
+
+.global-search-result-item:hover {
+  transform: translateY(-2px);
+  background: #ffffff;
+}
+
+.global-search-result-type {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: #713844;
+  margin-bottom: 4px;
+  display: block;
+}
+
+.global-search-result-item h3 {
+  font-family: var(--serif);
+  font-size: 18px;
+  margin: 0 0 6px;
+  color: #292528;
+}
+
+.global-search-result-item p {
+  margin: 0;
+  font-size: 13px;
+  color: #51544b;
+  line-height: 1.5;
+}
+
+.global-search-info {
+  text-align: center;
+  padding: 20px;
+  color: rgba(247, 244, 236, 0.7);
+  font-size: 13px;
+}
+
+.site-footer {
+  background: rgba(35, 31, 31, 0.95);
+  color: rgba(247, 244, 236, 0.8);
+  border-top: 1px solid rgba(247, 244, 236, 0.15);
+}
+
+.site-footer a {
+  color: #f7f4ec;
+}
+
+@media (max-width: 768px) {
+  .home-search-section {
+    margin: 0 4% 30px;
+    padding: 20px;
+  }
+}
