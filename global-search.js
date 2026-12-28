@@ -6,6 +6,8 @@ document.addEventListener("DOMContentLoaded", () => {
   if (!searchInput || !resultsContainer) return;
 
   const catalog = window.casaDaPalavraCatalogo ?? { articles: [], videos: [], pdfs: [], books: [] };
+  const articleContentCache = new Map();
+  let allArticlesLoaded = false;
 
   function normalizeText(text) {
     return (text ?? "")
@@ -14,7 +16,48 @@ document.addEventListener("DOMContentLoaded", () => {
       .toLocaleLowerCase("pt-BR");
   }
 
-  function performSearch(query) {
+  // Preload all article bodies in the background so search is instant and robust
+  async function preloadArticles() {
+    if (allArticlesLoaded) return;
+    const promises = (catalog.articles ?? []).map(async (article) => {
+      if (!article.htmlFile) return;
+      const filePath = article.htmlFile.replace(/\\/g, "/");
+      if (articleContentCache.has(filePath)) return;
+      try {
+        const response = await fetch(filePath);
+        if (!response.ok) return;
+        const html = await response.text();
+        const parser = new DOMParser();
+        const doc = parser.parseFromString(html, "text/html");
+        const contentEl = doc.querySelector("article") || doc.querySelector("main") || doc.body;
+        const text = contentEl ? contentEl.textContent || "" : "";
+        articleContentCache.set(filePath, text);
+        articleContentCache.set(article.htmlFile, text); // cache both
+      } catch (err) {
+        // Ignore fetch errors during preload
+      }
+    });
+    await Promise.all(promises);
+    allArticlesLoaded = true;
+  }
+
+  // Start preloading immediately
+  preloadArticles();
+
+  function extractSnippet(fullText, q, maxLength = 160) {
+    const normalizedFull = normalizeText(fullText);
+    const index = normalizedFull.indexOf(q);
+    if (index === -1) return "";
+    
+    const start = Math.max(0, index - 60);
+    const end = Math.min(fullText.length, start + maxLength);
+    let snippet = fullText.substring(start, end).replace(/\s+/g, " ").trim();
+    if (start > 0) snippet = "..." + snippet;
+    if (end < fullText.length) snippet = snippet + "...";
+    return snippet;
+  }
+
+  async function performSearch(query) {
     const q = normalizeText(query.trim());
     if (!q) {
       resultsContainer.replaceChildren();
@@ -22,18 +65,38 @@ document.addEventListener("DOMContentLoaded", () => {
       return;
     }
 
+    // Ensure articles are loaded if user searches immediately
+    if (!allArticlesLoaded) {
+      await preloadArticles();
+    }
+
     if (clearButton) clearButton.style.display = "block";
     const matches = [];
 
-    // 1. Search Articles
+    // 1. Search Articles (Metadata + Body Text)
     for (const article of catalog.articles ?? []) {
-      const text = [article.title, article.category, article.subcategory, article.excerpt].filter(Boolean).join(" ");
-      if (normalizeText(text).includes(q)) {
+      const metaText = [article.title, article.category, article.subcategory, article.excerpt].filter(Boolean).join(" ");
+      const normalizedMeta = normalizeText(metaText);
+      const filePath = article.htmlFile ? article.htmlFile.replace(/\\/g, "/") : "";
+      const bodyText = articleContentCache.get(filePath) || articleContentCache.get(article.htmlFile) || "";
+      const normalizedBody = normalizeText(bodyText);
+
+      if (normalizedMeta.includes(q)) {
         matches.push({
           type: "Artigo",
           title: article.title,
           description: article.excerpt || article.category,
-          url: article.htmlFile ? article.htmlFile : "artigos/index.html"
+          url: article.htmlFile ? article.htmlFile : "artigos/index.html",
+          score: 2
+        });
+      } else if (normalizedBody.includes(q)) {
+        const bodySnippet = extractSnippet(bodyText, q);
+        matches.push({
+          type: "Artigo (Menção no texto)",
+          title: article.title,
+          description: bodySnippet || article.excerpt || article.category,
+          url: article.htmlFile ? article.htmlFile : "artigos/index.html",
+          score: 1
         });
       }
     }
@@ -48,7 +111,8 @@ document.addEventListener("DOMContentLoaded", () => {
           type: "Vídeo",
           title: video.title,
           description: [video.category, video.author].filter(Boolean).join(" · "),
-          url: url
+          url: url,
+          score: 2
         });
       }
     }
@@ -62,7 +126,8 @@ document.addEventListener("DOMContentLoaded", () => {
           type: "Material / PDF",
           title: pdf.title,
           description: [pdf.author, pdf.category].filter(Boolean).join(" · "),
-          url: fileUrl
+          url: fileUrl,
+          score: 2
         });
       }
     }
@@ -75,7 +140,8 @@ document.addEventListener("DOMContentLoaded", () => {
           type: "Livro de Estudo",
           title: book.title,
           description: [book.author, book.category].filter(Boolean).join(" · "),
-          url: book.amazonUrl || "livros/index.html"
+          url: book.amazonUrl || "livros/index.html",
+          score: 2
         });
       }
     }

@@ -1,6 +1,60 @@
 window.casaDaPalavraCatalogo = {
   articles: [
     {
+      title: "Início do ministério de Jesus",
+      category: "Evangelhos",
+      excerpt: "Estudo introdutório sobre a pregação de João Batista, o batismo e a tentação, os sinais em Caná e Samaria, a ética do Reino, as parábolas e os milagres.",
+      htmlFile: "artigos/conteudos/evangelho/inicio-do-ministerio-de-jesus.html",
+    },
+    {
+      title: "Nascimento e Infância de Jesus",
+      category: "Evangelhos",
+      excerpt: "Estudo detalhado sobre as narrativas de nascimento em Mateus e Lucas, as genealogias, o cumprimento profético, a concepção virginal e o Prólogo de João.",
+      htmlFile: "artigos/conteudos/evangelho/nascimento-e-infancia-de-jesus.html",
+    },
+    {
+      title: "Introdução ao Evangelho de João",
+      category: "Evangelhos",
+      excerpt: "Estudo aprofundado do Evangelho de João, abordando o prólogo do Logos, a estrutura de sinais e discursos, a escatologia realizada e a autoria do discípulo amado.",
+      htmlFile: "artigos/conteudos/evangelho/introducao-ao-evangelho-de-joao.html",
+    },
+    {
+      title: "Introdução ao Evangelho de Lucas",
+      category: "Evangelhos",
+      excerpt: "Análise detalhada da obra dupla Lucas-Atos, abrangendo o quiasmo geográfico, a compaixão de Jesus pelos párias, a mordomia dos bens e a autoria lucana.",
+      htmlFile: "artigos/conteudos/evangelho/introducao-ao-evangelho-de-lucas.html",
+    },
+    {
+      title: "Introdução ao Evangelho de Mateus",
+      category: "Evangelhos",
+      excerpt: "Análise detalhada do Evangelho de Mateus, abordando sua estrutura em cinco blocos, a cristologia do novo Moisés, o universalismo e o contexto pós-70 d.C.",
+      htmlFile: "artigos/conteudos/evangelho/introducao-ao-evangelho-de-mateus.html",
+    },
+    {
+      title: "Introdução ao Evangelho de Marcos",
+      category: "Evangelhos",
+      excerpt: "Análise introdutória das tradições manuscritas, do equilíbrio cristológico, do discipulado e da origem romana de Marcos.",
+      htmlFile: "artigos/conteudos/evangelho/introducao-ao-evangelho-de-marcos.html",
+    },
+    {
+      title: "Contexto Político: Do Período Persa à Dinastia Herodiana e ao Domínio Romano",
+      category: "Evangelhos",
+      excerpt: "Análise abrangente das transições políticas, imperiais e dinásticas que moldaram o cenário histórico no qual o ministério de Jesus se desenvolveu.",
+      htmlFile: "artigos/conteudos/evangelho/contexto-politico-periodo-persa-dinastia-herodiana-dominio-romano.html",
+    },
+    {
+      title: "Contexto Religioso: Filosofias Helenísticas, Mistérios e Correntes do Judaísmo",
+      category: "Evangelhos",
+      excerpt: "Exploração detalhada do ambiente espiritual greco-romano e da pluralidade de grupos, literaturas e práticas do judaísmo do Segundo Templo.",
+      htmlFile: "artigos/conteudos/evangelho/contexto-religioso-filosofias-helenisticas-misterios-correntes-judaismo.html",
+    },
+    {
+      title: "Contexto Socioeconômico e Cotidianidade no Tempo do Novo Testamento",
+      category: "Evangelhos",
+      excerpt: "Retrato vívido da geografia, das moradias, das rotinas diárias, da estratificação de classes e dos valores culturais no mundo neotestamentário.",
+      htmlFile: "artigos/conteudos/evangelho/contexto-socioeconomico-e-cotidianidade-no-tempo-do-novo-testamento.html",
+    },
+    {
       title: "O profeta Amós",
       category: "Profetas",
       excerpt: "Amós denuncia a injustiça social, o culto vazio e a falsa segurança da eleição em nome da verdadeira justiça.",
@@ -390,7 +444,8 @@ window.casaDaPalavraCatalogo = {
       "Pós-Exílio",
       "Período Interbíblico / Segundo Templo"
     ],
-    Profetas: []
+    Profetas: [],
+    Evangelhos: [],
   },
   books: [
     { 
@@ -838,6 +893,14 @@ window.casaDaPalavraCatalogo = {
       coverImage: "images\\comentario_biblico_popular_novo_testamento.jpg",
       description: "",
       amazonUrl: "https://www.amazon.com.br/Coment%C3%A1rio-B%C3%ADblico-Popular-Novo-Testamento/dp/8573255382"
+    },
+    {
+      title: "Introdução aos Evangelhos",
+      author: "Craig Blomberg",
+      category: "Temas Variados",
+      coverImage: "images\\evangelhos_craig_blomberg_.jpg",
+      description: "",
+      amazonUrl: "https://www.amazon.com.br/Introdu%C3%A7%C3%A3o-Evangelhos-Pesquisa-Abrangente-Evangelhos/dp/8527507412"
     }
     
     
