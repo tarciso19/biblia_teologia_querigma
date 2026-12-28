@@ -34,6 +34,7 @@ Atue como um especialista em Bíblia e Teologia Católica. A partir do arquivo J
 1. **Desenvolvimento Coerente:**
 
    * Não faça apenas um resumo do JSON. Desenvolva as anotações e organize-as em uma exposição bíblico-teológica coerente, preservando integralmente as ideias, argumentos e conexões construídas no estudo original.
+   * **CASO O USUÁRIO DIGITE "FIDELIDADE ÀS TRANSCRIÇÕES", FAÇA UM ARTIGO EXTENSO INCLUINDO O MÁXIMO POSSÍVEL DAS SUAS TRANSCRIÇÕES LITERAIS disponíveis na chave "`transcricao_integral_por_pagina`" no json e comece a sua resposta dizendo "Serei fiel as transcrições" para deixar claro que a isntrução foi compreendida.**
 2. **Estilo de Escrita:**
 
    * Escreva em estilo bíblico-teológico, didático e pastoral.

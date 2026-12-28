@@ -1,0 +1,112 @@
+/* Estilos específicos para o diagrama do quiasmo de Lucas-Atos */
+.chiastic-schema {
+  margin: 36px 0;
+  padding: 30px;
+  background: var(--paper-deep);
+  border: 1px solid var(--line);
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.04);
+}
+
+.chiastic-header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.chiastic-header h2 {
+  font-size: 24px;
+  color: var(--wine-dark);
+  margin-bottom: 6px;
+}
+
+.chiastic-header p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.chiastic-funnel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  max-width: 580px;
+  margin: 0 auto;
+}
+
+.chiastic-top-box,
+.chiastic-bottom-box {
+  width: 100%;
+  padding: 12px;
+  background: var(--wine-dark);
+  color: var(--paper);
+  text-align: center;
+  font-weight: 700;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.chiastic-level {
+  width: var(--level-width, 100%);
+  padding: 10px 16px;
+  background: white;
+  border: 1px solid var(--line);
+  text-align: center;
+  font-size: 13px;
+  color: var(--ink);
+  transition: transform 0.2s, background 0.2s;
+}
+
+.chiastic-level:hover {
+  background: #fdfcf7;
+  transform: scale(1.01);
+}
+
+.chiastic-l1 { width: 96%; }
+.chiastic-l2 { width: 84%; }
+.chiastic-l3 { width: 72%; }
+.chiastic-l4 { width: 60%; }
+
+.chiastic-center {
+  width: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 14px 10px;
+  background: var(--gold);
+  color: var(--wine-dark);
+  border: 2px solid var(--wine-dark);
+  text-align: center;
+}
+
+.chiastic-center-content {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.chiastic-center-content strong {
+  font-size: 10px;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+
+.chiastic-center-content span {
+  font-family: var(--serif);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.chiastic-brace-left,
+.chiastic-brace-right {
+  font-size: 22px;
+  font-weight: 300;
+  color: var(--wine-dark);
+}
+
+@media (max-width: 600px) {
+  .chiastic-schema { padding: 16px; }
+  .chiastic-level { width: 98% !important; font-size: 12px; }
+  .chiastic-center { width: 90%; }
+}

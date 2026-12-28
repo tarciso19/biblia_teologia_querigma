@@ -1,6 +1,67 @@
 window.casaDaPalavraCatalogo = {
   articles: [
     {
+      title: "Reflexões bíblicas e teológicas sobre Maria",
+      category: "Maria",
+      subcategory: "Mariologia e Teologia Bíblica",
+      excerpt: "Estudo bíblico e teológico sobre Maria, abordando a teologia das alianças, o paralelismo entre o Primeiro e o Novo Adão e Eva, a figura de Maria como a Nova Arca da Aliança e a promessa davídica.",
+      htmlFile: "artigos/conteudos/maria/reflexoes-biblicas-e-teologicas-sobre-maria.html",
+    },
+    {
+      title: "Início do ministério de Jesus",
+      category: "Evangelhos",
+      excerpt: "Estudo introdutório sobre a pregação de João Batista, o batismo e a tentação, os sinais em Caná e Samaria, a ética do Reino, as parábolas e os milagres.",
+      htmlFile: "artigos/conteudos/evangelho/inicio-do-ministerio-de-jesus.html",
+    },
+    {
+      title: "Nascimento e Infância de Jesus",
+      category: "Evangelhos",
+      excerpt: "Estudo detalhado sobre as narrativas de nascimento em Mateus e Lucas, as genealogias, o cumprimento profético, a concepção virginal e o Prólogo de João.",
+      htmlFile: "artigos/conteudos/evangelho/nascimento-e-infancia-de-jesus.html",
+    },
+    {
+      title: "Introdução ao Evangelho de João",
+      category: "Evangelhos",
+      excerpt: "Estudo aprofundado do Evangelho de João, abordando o prólogo do Logos, a estrutura de sinais e discursos, a escatologia realizada e a autoria do discípulo amado.",
+      htmlFile: "artigos/conteudos/evangelho/introducao-ao-evangelho-de-joao.html",
+    },
+    {
+      title: "Introdução ao Evangelho de Lucas",
+      category: "Evangelhos",
+      excerpt: "Análise detalhada da obra dupla Lucas-Atos, abrangendo o quiasmo geográfico, a compaixão de Jesus pelos párias, a mordomia dos bens e a autoria lucana.",
+      htmlFile: "artigos/conteudos/evangelho/introducao-ao-evangelho-de-lucas.html",
+    },
+    {
+      title: "Introdução ao Evangelho de Mateus",
+      category: "Evangelhos",
+      excerpt: "Análise detalhada do Evangelho de Mateus, abordando sua estrutura em cinco blocos, a cristologia do novo Moisés, o universalismo e o contexto pós-70 d.C.",
+      htmlFile: "artigos/conteudos/evangelho/introducao-ao-evangelho-de-mateus.html",
+    },
+    {
+      title: "Introdução ao Evangelho de Marcos",
+      category: "Evangelhos",
+      excerpt: "Análise introdutória das tradições manuscritas, do equilíbrio cristológico, do discipulado e da origem romana de Marcos.",
+      htmlFile: "artigos/conteudos/evangelho/introducao-ao-evangelho-de-marcos.html",
+    },
+    {
+      title: "Contexto Político: Do Período Persa à Dinastia Herodiana e ao Domínio Romano",
+      category: "Evangelhos",
+      excerpt: "Análise abrangente das transições políticas, imperiais e dinásticas que moldaram o cenário histórico no qual o ministério de Jesus se desenvolveu.",
+      htmlFile: "artigos/conteudos/evangelho/contexto-politico-periodo-persa-dinastia-herodiana-dominio-romano.html",
+    },
+    {
+      title: "Contexto Religioso: Filosofias Helenísticas, Mistérios e Correntes do Judaísmo",
+      category: "Evangelhos",
+      excerpt: "Exploração detalhada do ambiente espiritual greco-romano e da pluralidade de grupos, literaturas e práticas do judaísmo do Segundo Templo.",
+      htmlFile: "artigos/conteudos/evangelho/contexto-religioso-filosofias-helenisticas-misterios-correntes-judaismo.html",
+    },
+    {
+      title: "Contexto Socioeconômico e Cotidianidade no Tempo do Novo Testamento",
+      category: "Evangelhos",
+      excerpt: "Retrato vívido da geografia, das moradias, das rotinas diárias, da estratificação de classes e dos valores culturais no mundo neotestamentário.",
+      htmlFile: "artigos/conteudos/evangelho/contexto-socioeconomico-e-cotidianidade-no-tempo-do-novo-testamento.html",
+    },
+    {
       title: "O profeta Amós",
       category: "Profetas",
       excerpt: "Amós denuncia a injustiça social, o culto vazio e a falsa segurança da eleição em nome da verdadeira justiça.",
@@ -390,7 +451,8 @@ window.casaDaPalavraCatalogo = {
       "Pós-Exílio",
       "Período Interbíblico / Segundo Templo"
     ],
-    Profetas: []
+    Profetas: [],
+    Evangelhos: [],
   },
   books: [
     { 
@@ -838,6 +900,22 @@ window.casaDaPalavraCatalogo = {
       coverImage: "images\\comentario_biblico_popular_novo_testamento.jpg",
       description: "",
       amazonUrl: "https://www.amazon.com.br/Coment%C3%A1rio-B%C3%ADblico-Popular-Novo-Testamento/dp/8573255382"
+    },
+    {
+      title: "Introdução aos Evangelhos",
+      author: "Craig Blomberg",
+      category: "Temas Variados",
+      coverImage: "images\\evangelhos_craig_blomberg_.jpg",
+      description: "",
+      amazonUrl: "https://www.amazon.com.br/Introdu%C3%A7%C3%A3o-Evangelhos-Pesquisa-Abrangente-Evangelhos/dp/8527507412"
+    },
+    {
+      title: "Salve, Santa Rainha",
+      author: "Scott Hahn",
+      category: "Temas Variados",
+      coverImage: "images\\salve_santa_rainha.jpg",
+      description: "",
+      amazonUrl: "https://www.amazon.com.br/Salve-Santa-Rainha-Scott-Hahn/dp/857465468X"
     }
     
     
@@ -854,109 +932,109 @@ window.casaDaPalavraCatalogo = {
   pdfs: [
     {
       title: "A história que a bíblia conta",
-      url: "https://onedrive.live.com/personal/ccba6afbb20bff8b/Documents/Projetos%20de%20Deus/B%C3%ADblia,%20Telologia%20e%20Querigma/PDFs/A%20hist%C3%B3ria%20que%20a%20b%C3%ADblia%20conta.pdf?CT=1798404433355&OR=ItemsView",
+      url: "https://1drv.ms/b/c/ccba6afbb20bff8b/IQAbwXgtidASRLjBN50ToTwIAa6Bno9BWgDR3_4KiVeflBg?e=yyx2Eu",
       summary: "Panorama geral da história da salvação e de Israel na Bíblia; aliança, patriarcas, êxodo, monarquia, exílio, profetas, Novo Testamento, história sagrada, contexto histórico.",
       coverImage: "images/a_historia_que_a_biblia_conta.png"
     },
     {
       title: "A Páscoa",
-      url: "https://onedrive.live.com/personal/ccba6afbb20bff8b/Documents/Projetos%20de%20Deus/B%C3%ADblia,%20Telologia%20e%20Querigma/PDFs/A%20Páscoa.pdf?CT=1798404433355&OR=ItemsView",
+      url: "https://1drv.ms/b/c/ccba6afbb20bff8b/IQBCH7dIR2uoRb2wyxEC68hmATrSe0O59KX0UddulIvlXcg?e=BjJWbi",
       summary: "Estudo sobre a Páscoa judaica e cristã; libertação do Egito, cordeiro pascal, êxodo, passagens bíblicas, sentido soteriológico, mistério pascal, Cristo como Cordeiro.",
       coverImage: "images/a_pascoa.png"
     },
     {
       title: "Atos dos apóstolos e as comunidades cristãs",
-      url: "https://onedrive.live.com/personal/ccba6afbb20bff8b/Documents/Projetos%20de%20Deus/B%C3%ADblia,%20Telologia%20e%20Querigma/PDFs/Atos%20dos%20apóstolos%20e%20as%20comunidades%20cristãs.pdf?CT=1798404433355&OR=ItemsView",
+      url: "https://1drv.ms/b/c/ccba6afbb20bff8b/IQDefiV_i-3mR6ef75aQPjijAdMRz3uBKM5BGs5nArdENL4?e=HHLt5k",
       summary: "Estudo sobre o livro de Atos dos Apóstolos e o surgimento das primeiras comunidades cristãs; Pentecostes, missão de Paulo, testemunho, vida fraterna, koinonia, Igreja primitiva.",
       coverImage: "images/atos_dos_apostolos_e_as_comunidades_cristas.png"
     },
     {
       title: "Em nenhum outro há Salvação",
-      url: "https://onedrive.live.com/personal/ccba6afbb20bff8b/Documents/Projetos%20de%20Deus/B%C3%ADblia,%20Telologia%20e%20Querigma/PDFs/Em%20nenhum%20outro%20há%20Salvação.pdf?CT=1798404433355&OR=ItemsView",
+      url: "https://1drv.ms/p/c/ccba6afbb20bff8b/IQASyaDB5eUoQ5eyR7iXFr5WAV8Ki42C1iha2_Fr4v6tRqk?e=IPdnLi",
       summary: "Slides de formação teológica sobre o querigma e a salvação em Cristo; unicidade de Jesus, redenção, pecado e salvação, senhorio de Cristo, fé e conversão.",
       coverImage: "images/em_nenhum_outro_ha_salvacao.png"
     },
     {
       title: "Fariseus e Saduceus",
-      url: "https://onedrive.live.com/personal/ccba6afbb20bff8b/Documents/Projetos%20de%20Deus/B%C3%ADblia,%20Telologia%20e%20Querigma/PDFs/Fariseus%20e%20Saduceus.pdf?CT=1798404433355&OR=ItemsView",
+      url: "https://1drv.ms/b/c/ccba6afbb20bff8b/IQCuoiROBgoES6Ev7AfFHXcDAWope6hvaC89oM7fifkuSzo?e=zBedvS",
       summary: "Estudo sobre os grupos religiosos do judaísmo no tempo de Jesus; fariseus, saduceus, escribas, tradição oral, ressurreição, lei, Templo, contexto do Novo Testamento.",
       coverImage: "images/fariseus_e_saduceus.png"
     },
     {
       title: "Fundamentos Bíblicos e Teológicos da Vida Fraterna",
-      url: "https://onedrive.live.com/personal/ccba6afbb20bff8b/Documents/Projetos%20de%20Deus/B%C3%ADblia,%20Telologia%20e%20Querigma/PDFs/Fundamentos%20Bíblicos%20e%20Teológicos%20da%20Vida%20Fraterna.pdf?CT=1798404433355&OR=ItemsView",
+      url: "https://1drv.ms/b/c/ccba6afbb20bff8b/IQB14_2i0uTrR57xTxrfKEfwASKDhtUgR33gQK-iuiWl5Cw?e=vxogzi",
       summary: "Fundamentos bíblicos e teológicos da comunhão e da vida fraterna na Igreja; comunhão trinitária, koinonia, partilha, vida cristã, amor ao próximo, comunidade.",
       coverImage: "images/fundamentos_biblicos_e_teologicos_da_vida_fraterna.png"
     },
     {
       title: "Maria - nova criação, arca da aliança e o velo de gedeão",
-      url: "https://onedrive.live.com/personal/ccba6afbb20bff8b/Documents/Projetos%20de%20Deus/B%C3%ADblia,%20Telologia%20e%20Querigma/PDFs/Maria%20-%20nova%20criação,%20arca%20da%20aliança%20e%20o%20velo%20de%20gedeão.pdf?CT=1798404433355&OR=ItemsView",
+      url: "https://1drv.ms/b/c/ccba6afbb20bff8b/IQCgNnDMoaNYRK7e76v0qkrQAYNniyEuHqBrlBmCJikxnKU?e=ezfqyz",
       summary: "Estudo mariológico e tipológico sobre a Virgem Maria; nova criação, Arca da Aliança, velo de Gideão, figura de Maria no Antigo Testamento, tipologia bíblica, salvação.",
       coverImage: "images/maria_-_nova_criacao__arca_da_alianca_e_o_velo_de_gedeao.png"
     },
     {
       title: "Milagres - A cura da sogra de Pedro Mc 1, 29-31",
-      url: "https://onedrive.live.com/personal/ccba6afbb20bff8b/Documents/Projetos%20de%20Deus/B%C3%ADblia,%20Telologia%20e%20Querigma/PDFs/Milagres%20-%20A%20cura%20da%20sogra%20de%20Pedro%20Mc%201,%2029-31.pdf?CT=1798404433355&OR=ItemsView",
+      url: "https://1drv.ms/b/c/ccba6afbb20bff8b/IQDFBMvG7sS6RKKGYpba6uhLATm66efq0GHhiwXJKg7jvRA?e=DUcVlc",
       summary: "Estudo exegético e pastoral sobre o milagre da cura da sogra de Pedro em Marcos 1,29-31; serviço, diakonia, cura, milagres de Jesus, fé cristã.",
       coverImage: "images/milagres_-_a_cura_da_sogra_de_pedro_mc_1__29-31.png"
     },
     {
       title: "Milagres - A cura do Leproso Mc 1, 40-45",
-      url: "https://onedrive.live.com/personal/ccba6afbb20bff8b/Documents/Projetos%20de%20Deus/B%C3%ADblia,%20Telologia%20e%20Querigma/PDFs/Milagres%20-%20A%20cura%20do%20Leproso%20Mc%201,%2040-45.pdf?CT=1798404433355&OR=ItemsView",
+      url: "https://1drv.ms/b/c/ccba6afbb20bff8b/IQDBAx-Q_IRDS5gKyInCjXyjAdKy4y0FnC2AaEhHy58-MZg?e=V28JHR",
       summary: "Estudo exegético e pastoral sobre a cura do leproso em Marcos 1,40-45; lepra, impureza ritual, compaixão de Jesus, toque curador, margem e centro.",
       coverImage: "images/milagres_-_a_cura_do_leproso_mc_1__40-45.png"
     },
     {
       title: "O fogo que não se apaga - 2 Mc 1, 19-23",
-      url: "https://onedrive.live.com/personal/ccba6afbb20bff8b/Documents/Projetos%20de%20Deus/B%C3%ADblia,%20Telologia%20e%20Querigma/PDFs/O%20fogo%20que%20não%20se%20apaga%20-%202%20Mc%201,%2019-23.pdf?CT=1798404433355&OR=ItemsView",
+      url: "https://1drv.ms/b/c/ccba6afbb20bff8b/IQBZ5JSUVRU2QqITlJrj8paIAbwt3xIXkD0vvkBChXcZeys?e=a33eel",
       summary: "Estudo sobre o episódio do fogo sagrado em 2 Macabeus 1,19-23; Neemias, altar, sacrifício, purificação do Templo, história deuterocanônica, perseguição e fidelidade.",
       coverImage: "images/o_fogo_que_nao_se_apaga_-_2_mc_1__19-23.png"
     },
     {
       title: "O Getsêmani",
-      url: "https://onedrive.live.com/personal/ccba6afbb20bff8b/Documents/Projetos%20de%20Deus/B%C3%ADblia,%20Telologia%20e%20Querigma/PDFs/O%20Getsêmani.pdf?CT=1798404433355&OR=ItemsView",
+      url: "https://1drv.ms/b/c/ccba6afbb20bff8b/IQDjhWiVjYIjQKQgjysriKiIAQYOzPG0S1c8aoyH3HzYoMc?e=0Vwlk0",
       summary: "Meditação e estudo bíblico sobre a agonia de Jesus no Getsêmani; oração no Horto, paixão de Jesus, vontade do Pai, cálice, vigilância, entrega total.",
       coverImage: "images/o_getsemani.png"
     },
     {
       title: "O Mistério da Felicidade",
-      url: "https://onedrive.live.com/personal/ccba6afbb20bff8b/Documents/Projetos%20de%20Deus/B%C3%ADblia,%20Telologia%20e%20Querigma/PDFs/O%20Mistério%20da%20Felicidade.pdf?CT=1798404433355&OR=ItemsView",
+      url: "https://1drv.ms/b/c/ccba6afbb20bff8b/IQCio5LaDr5CQZLE9UyubovgAUWriKfR0GIQVFcOgf4Wsqs?e=JgZmBj",
       summary: "Reflexão bíblico-teológica sobre a verdadeira felicidade e as Bem-Aventuranças; sentido da vida, beatitudes, reino dos céus, alegria cristã, conversão.",
       coverImage: "images/o_misterio_da_felicidade.png"
     },
     {
       title: "Os números na Bíblia",
-      url: "https://onedrive.live.com/personal/ccba6afbb20bff8b/Documents/Projetos%20de%20Deus/B%C3%ADblia,%20Telologia%20e%20Querigma/PDFs/Os%20números%20na%20Bíblia.pdf?CT=1798404433355&OR=ItemsView",
+      url: "https://1drv.ms/b/c/ccba6afbb20bff8b/IQAGsfLjpFJIRoujc1namlaSAQ85KLiYjDIejD7RYA-Tv0k?e=tNyndm",
       summary: "Estudo sobre a simbologia dos números sagrados na Bíblia; número sete, doze, quarenta, linguagem apocalíptica e numérica, sentido espiritual dos números.",
       coverImage: "images/os_numeros_ba_biblia.png"
     },
     {
       title: "Parábola do bom samaritano",
-      url: "https://onedrive.live.com/personal/ccba6afbb20bff8b/Documents/Projetos%20de%20Deus/B%C3%ADblia,%20Telologia%20e%20Querigma/PDFs/Parábola%20do%20bom%20samaritano.pdf?CT=1798404433355&OR=ItemsView",
+      url: "https://1drv.ms/b/c/ccba6afbb20bff8b/IQBMcW-o3I8tTrFWrtqx69kHAaYKstyV8sW6ia8S2yAoDew?e=4Eu2Np",
       summary: "Estudo exegético e pastoral da parábola do Bom Samaritano em Lucas 10; amor ao próximo, quem é meu próximo, misericórdia, sacerdote e levita, caminho de Jerusalém a Jericó.",
       coverImage: "images/parabola_do_bom_samaritano.png"
     },
     {
       title: "Parábola do semeador Lc 8, 4-15",
-      url: "https://onedrive.live.com/personal/ccba6afbb20bff8b/Documents/Projetos%20de%20Deus/B%C3%ADblia,%20Telologia%20e%20Querigma/PDFs/Parábola%20do%20semeador%20Lc%208,%204-15.pdf?CT=1798404433355&OR=ItemsView",
+      url: "https://1drv.ms/b/c/ccba6afbb20bff8b/IQDVNTr5UWyER5L0pWUEV5OIAVEsT-26cUPOFhdDl3En208?e=TTUjTZ",
       summary: "Estudo exegético da parábola do Semeador em Lucas 8,4-15; tipos de terreno, semente como a Palavra de Deus, corações abertos, frutificação espiritual.",
       coverImage: "images/parabola_do_semeador_lc_8__4-15.png"
     },
     {
       title: "Simbologia do livro de Daniel",
-      url: "https://onedrive.live.com/personal/ccba6afbb20bff8b/Documents/Projetos%20de%20Deus/B%C3%ADblia,%20Telologia%20e%20Querigma/PDFs/Simbologia%20do%20livro%20de%20Daniel.pdf?CT=1798404433355&OR=ItemsView",
+      url: "https://1drv.ms/b/c/ccba6afbb20bff8b/IQAV94HztblGSp2Akb716oPRAUAKYAheOjAWApfDG0sGYhI?e=QsuLHg",
       summary: "Estudo sobre a simbologia, profecia e apocalíptica do livro de Daniel; impérios mundiais, estátua de Nabucodonosor, filho do homem, esperança na perseguição.",
       coverImage: "images/simbologia_do_livro_de_daniel.png"
     },
     {
       title: "São José na Bíblia",
-      url: "https://onedrive.live.com/personal/ccba6afbb20bff8b/Documents/Projetos%20de%20Deus/B%C3%ADblia,%20Telologia%20e%20Querigma/PDFs/São%20José%20na%20Bíblia.pdf?CT=1798404433355&OR=ItemsView",
+      url: "https://1drv.ms/b/c/ccba6afbb20bff8b/IQBFV3vSk19lSLzeVtcH72G3AYwkVVI-ozn4PGhnjR8dLIQ?e=4cJ7pa",
       summary: "Estudo bíblico sobre a figura de São José; pai adotivo de Jesus, homem justo, silêncio de José, sonhos, Sagrada Família, proteção do Menino Jesus.",
       coverImage: "images/sao_jose_na_biblia.png"
     },
     {
       title: "Universalismo da salvação dentro do Evangelho de Lucas",
-      url: "https://onedrive.live.com/personal/ccba6afbb20bff8b/Documents/Projetos%20de%20Deus/B%C3%ADblia,%20Telologia%20e%20Querigma/PDFs/Universalismo%20da%20salvação%20dentro%20do%20Evangelho%20de%20Lucas.pdf?CT=1798404433355&OR=ItemsView",
+      url: "https://1drv.ms/b/c/ccba6afbb20bff8b/IQBWeMl3pZalSqP6txvBM4u_AbEW08IqWb_H9V7es-L5Dbk?e=JKe2x8",
       summary: "Estudo teológico sobre o universalismo da salvação no Evangelho de Lucas; abertura aos gentios, pobres, marginalizados, misericórdia universal de Deus em Cristo.",
       coverImage: "images/universalismo_da_salvacao_dentro_do_evangelho_de_lucas.png"
     }
