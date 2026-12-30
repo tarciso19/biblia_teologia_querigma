@@ -5,6 +5,5 @@ test.json
 __pycache__
 *.pyc
 requirements.txt
-saints.css
 transcribe_reels.py
 .clinerules/workflows/criar-artigo.prompt.md
