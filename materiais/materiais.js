@@ -41,10 +41,8 @@ function buildCover(material, external) {
   const cover = createElement("a", "material-cover");
   cover.href = getMaterialUrl(material);
   cover.setAttribute("aria-label", `Abrir material: ${material.title}`);
-  if (external) {
-    cover.target = "_blank";
-    cover.rel = "noopener noreferrer";
-  }
+  cover.target = "_blank";
+  cover.rel = "noopener noreferrer";
   if (material.coverImage) {
     const image = createElement("img", "material-cover-image");
     image.src = material.coverImage;
@@ -100,15 +98,11 @@ function renderMaterials() {
     const external = isExternalFile(material.file);
     const card = createElement("article", "material-card");
     const info = createElement("div", "material-info");
-    const action = createElement("a", "material-download", external ? "Abrir material ↗" : "Baixar PDF ↓");
+    const action = createElement("a", "material-download", external ? "Abrir material ↗" : "Abrir material ↗");
     action.href = getMaterialUrl(material);
-    action.setAttribute("aria-label", `${external ? "Abrir material" : "Baixar PDF"}: ${material.title}`);
-    if (external) {
-      action.target = "_blank";
-      action.rel = "noopener noreferrer";
-    } else {
-      action.setAttribute("download", "");
-    }
+    action.setAttribute("aria-label", `Abrir material: ${material.title}`);
+    action.target = "_blank";
+    action.rel = "noopener noreferrer";
     info.append(
       createElement("h3", "", material.title),
       createElement("p", "", [material.author, getMaterialCategory(material)].filter(Boolean).join(" · ")),
