@@ -38,7 +38,10 @@ button, a, input { -webkit-tap-highlight-color: transparent; }
 .home-intro { padding: 54px 7.2% 34px; }
 .home-intro .eyebrow { margin-bottom: 17px; }
 .home-intro h1 { margin-bottom: 14px; font-size: 66px; line-height: 1.02; }
-.home-intro > p:last-child { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.7; }
+.home-quote { margin: 0; display: flex; align-items: flex-start; gap: 20px; }
+.home-quote .quote-mark { color: var(--gold); font-family: var(--serif); font-size: 72px; line-height: .8; transform: translateY(-8px); }
+.home-quote-body h1 { margin-bottom: 10px; font-size: clamp(24px, 4.2vw, 66px); line-height: 1.05; white-space: nowrap; }
+.home-quote-body cite { display: block; color: var(--wine); font-family: var(--sans); font-size: 13px; font-style: normal; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; }
 .updates-signup { max-width: 1440px; margin: 0 7.2% 34px; padding: 25px 30px; display: flex; align-items: center; justify-content: space-between; gap: 28px; border-left: 4px solid var(--gold); background: var(--wine-dark); color: var(--paper); }
 .updates-signup-copy { max-width: 620px; }
 .updates-signup-kicker { margin: 0 0 7px; color: #e5c99a; font-size: 9px; font-weight: 700; letter-spacing: 1.3px; text-transform: uppercase; }
